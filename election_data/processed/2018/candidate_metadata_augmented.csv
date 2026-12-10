@@ -1,0 +1,1657 @@
+﻿county_id,oevk_id,candidate_id,candidate_name,party_code
+01,01,001,Csárdi Antal,45
+01,01,002,Hollik István,28
+01,01,003,Losonczy Pál Péter,30
+01,01,004,Horváth András Gergely,18
+01,01,005,Fekete-Győr András,09
+01,01,006,Juhász Péter,38
+01,01,007,Váradiné Naszályi Márta,20
+01,02,001,Dr. Simicskó István,28
+01,02,002,Gy. Németh Erzsébet,11
+01,02,003,Kreitler-Sas Máté,45
+01,02,004,Dr. Bardócz-Tódor András,30
+01,02,005,Bedő Dávid,09
+01,02,006,Fischer Roland,18
+01,02,007,Benyovszky Gábor,37
+01,02,008,Petre-Varga Fruzsina Zsuzsanna,05
+01,02,009,Kóber György Márk,38
+01,03,001,Dr. Gulyás Gergely Győző,28
+01,03,002,Bauer Tamás,11
+01,03,003,Hajdu Mária,45
+01,03,004,Gyöngyösi Márton Balázs,30
+01,03,005,Kovács Gergely,18
+01,03,006,Kádár Barnabás Áron,09
+01,03,007,Bényi Hajnal,38
+01,04,001,Varga Mihály,28
+01,04,002,Niedermüller Péter,11
+01,04,003,Ungár Péter Károly,45
+01,04,004,Kovács Tamás Ferenc,30
+01,04,005,Benedek Márton,09
+01,04,006,Juhász Veronika Anna,18
+01,04,007,Arató István,37
+01,04,008,Mihalik Zoltán László,38
+01,05,001,Dr. Oláh Lajos,11
+01,05,002,Dr. Bajkai István,28
+01,05,003,Stummer János,30
+01,05,004,Moldován László,45
+01,05,005,Döme Zsuzsanna,18
+01,05,006,Soproni Tamás István,09
+01,05,007,Dr. Bokros Lajos András,-1
+01,06,001,Dr. Kocsis Máté Sándor,28
+01,06,002,Ara-Kovács Attila,11
+01,06,003,Dúró Dóra,30
+01,06,004,Jakabfy Tamás,45
+01,06,005,Baranyi Krisztina,38
+01,06,006,Dr. Cseh Katalin,09
+01,06,007,Racskó Gábor,18
+01,06,008,Konczos László József,37
+01,06,009,Jakab Tamás,23
+01,06,010,Schauber Krisztina,53
+01,06,011,Dr. Suda Dezső József,22
+01,06,012,Mischinger Péterné,14
+01,07,001,Hiszékeny Dezső,20
+01,07,002,Harrach Tamás,28
+01,07,003,Magvasi Adrián,30
+01,07,004,Dr. Kerékgyártó István,45
+01,07,005,Hajnal Miklós,09
+01,07,006,Sebő Ferenc,18
+01,08,001,Tóth Csaba János,20
+01,08,002,Dr. Jelen Tamás,28
+01,08,003,Szávay István,30
+01,08,004,Barta János,45
+01,08,005,Szücs Attila,09
+01,08,006,Victora Zsolt,18
+01,08,007,Szentpáli Kolos,37
+01,09,001,Burány Sándor,20
+01,09,002,Dr. György István,28
+01,09,003,Tubák István,30
+01,09,004,Demeter Márta,45
+01,09,005,Tölcsér Borbála,09
+01,09,006,Kerezsi László,37
+01,09,007,Závoczki Tibor,23
+01,09,008,Pálfi Margit Erzsébet,14
+01,09,009,Kovács Csaba,-1
+01,09,010,Lantos Tivadar,-1
+01,09,011,Kara Sándor,22
+01,09,012,Postásné Balázs Ildikó Ilona,-1
+01,10,001,Szabó Timea,20
+01,10,002,Menczer Erzsébet Lívia,28
+01,10,003,Zsiga-Kárpát Dániel Gábor,30
+01,10,004,Donáth Anna Júlia,09
+01,10,005,Papp László Árpád,-1
+01,10,006,Póznik György Csaba,22
+01,10,007,Petővári Rolland,-1
+01,10,008,Dr. Ábrahám Júlia Mária,45
+01,10,009,Pataki Márton Dániel,38
+01,11,001,Varju László,11
+01,11,002,Dr. Zsigmond Barna Pál,28
+01,11,003,Hegedűs Lóránt Gézáné,30
+01,11,004,Kanász-Nagy Máté,45
+01,11,005,Horváth Imre,-1
+01,11,006,Molnár Tibor Dániel,09
+01,11,007,Paizs Miklós Lajos,18
+01,11,008,Fehérvári Zsolt István,37
+01,11,009,Sedon Béla,05
+01,11,010,Mónus Katalin,14
+01,11,011,Mészárosné Pércsi Anita,23
+01,11,012,Galyas István,53
+01,11,013,Horváth József,27
+01,11,014,Fuglovics-Hedvicsek Sándor,-1
+01,11,015,Gulyás Lászlóné,-1
+01,11,016,Derecskei Magdolna,52
+01,11,017,Agócs János,49
+01,11,018,Vinter Andrea,-1
+01,11,019,Stefán Réka Anett,-1
+01,12,001,Hajdu László,11
+01,12,002,László Tamás,28
+01,12,003,Dr. Gyenes Géza József,30
+01,12,004,Szilvágyi László,45
+01,12,005,Krisztics Bianka Ilona,09
+01,12,006,Pálmai Attila,18
+01,12,007,Móricz Eszter,-1
+01,12,008,Mihály László,37
+01,12,009,Parragh Lajos,53
+01,12,010,Honti Richárd,14
+01,12,011,Majoros István,52
+01,12,012,Huzsvári Erzsébet Mária,38
+01,13,001,Szatmáry Kristóf,28
+01,13,002,Vajda Zoltán Tamás,38
+01,13,003,Tokody Marcell Gergely,30
+01,13,004,Mizsei László,45
+01,13,005,Koch János,37
+01,13,006,Derecskei Anita,14
+01,13,007,Tóthné Farkas Anita,23
+01,13,008,Molnár Mikeás,-1
+01,13,009,Csomor Judit,29
+01,13,010,Szántai Péter,52
+01,13,011,Schiller Katalin Natália,22
+01,13,012,Tánczos Tamás Antal,-1
+01,13,013,Hollai Gábor Pál,09
+01,13,014,Nemes Gábor József,11
+01,14,001,Dunai Mónika,28
+01,14,002,Lukoczki Károly,20
+01,14,003,Szilágyi György,30
+01,14,004,Dr. Schmuck Erzsébet,45
+01,14,005,Tóth Endre,09
+01,14,006,Fléger István Tamás,37
+01,14,007,Kelemenné Jancsó Mónika,52
+01,14,008,Genetheim Barbara Éva,-1
+01,14,009,Radics Tibor,14
+01,15,001,Kunhalmi Ágnes,20
+01,15,002,Kucsák László,28
+01,15,003,Makai Tibor,30
+01,15,004,Mervel Zsolt,41
+01,15,005,Majoros Ágnes Málna,14
+01,15,006,Megyes Zoltán István,37
+01,15,007,Kozma Tímea,13
+01,15,008,Pilán László,23
+01,15,009,Szabó Balázs,22
+01,15,010,Nagy Károly,09
+01,15,011,Kassai Dániel,45
+01,15,012,Földényi György János,-1
+01,15,013,Nagy Gábor László,-1
+01,16,001,Dr. Hiller István,20
+01,16,002,Földesi Gyula,28
+01,16,003,Bencsik János,30
+01,16,004,Ferenczi István,45
+01,16,005,Teveli Dalma,09
+01,16,006,Deli Károly,23
+01,16,007,Fehér Máté József,13
+01,16,008,Papp Zoltán,-1
+01,16,009,Márton Kálmán,-1
+01,16,010,Grubicska Bettina,-1
+01,16,011,Somodi Klára,38
+01,17,001,Dr. Szabó Szabolcs,38
+01,17,002,Németh Szilárd István,28
+01,17,003,Bereczki Miklós,30
+01,17,004,Soltész Szilvia Nikolett,18
+01,17,005,Palczert Alexandra Petra,41
+01,17,006,Wolf József,37
+01,17,007,Honti-Majoros Ildikó,14
+01,17,008,Soós Réka Anna,13
+01,17,009,Andrásfai-Szerencse Ödön,23
+01,17,010,Bokor Sándor,15
+01,17,011,Kállai József,53
+01,17,012,Bossányi Edina,31
+01,17,013,Sztojka Ferenc,-1
+01,17,014,Kovács Enikő,22
+01,17,015,Csaja Józsefné,52
+01,17,016,Tóthné Király Beáta,16
+01,17,017,Szalai Imre,29
+01,17,018,Dukán András Ferenc,09
+01,17,019,Grubicska Gyuláné,05
+01,17,020,Nagy-Kovács Géza Csaba,-1
+01,17,021,Grubicska Kitti,-1
+01,17,022,Bangóné Borbély Ildikó,20
+01,17,023,Dr. Tenk András,45
+01,18,001,Molnár Gyula,20
+01,18,002,Németh Zsolt Attila,28
+01,18,003,Dr. Staudt Gábor,30
+01,18,004,Pitz Dániel,45
+01,18,005,Orosz Anna,09
+01,18,006,Hotz Antal István,18
+01,18,007,Szeibert Márton,-1
+01,18,008,Dr. Hajdu Nóra,38
+02,01,001,Dr. Mellár Tamás,-1
+02,01,002,Csizi Péter,28
+02,01,003,Fogarasi Gábor,30
+02,01,004,Dr. Keresztes László Lóránt,45
+02,01,005,Nemes Balázs,09
+02,01,006,Nagy Richárd,18
+02,01,007,Szeghy Mária,-1
+02,01,008,Bauer János,23
+02,01,009,Varga Dávid,13
+02,02,001,Dr. Hoppál Péter Tamás,28
+02,02,002,Gyimesi Gábor Jenő,30
+02,02,003,Nagy Ferenc,11
+02,02,004,Hohn Krisztina,45
+02,02,005,Berkecz Balázs,38
+02,02,006,Körömi Attila,09
+02,02,007,Martos Csongor,18
+02,02,008,Vasvári Ametiszt Rita,41
+02,02,009,Bogolin Csaba,23
+02,02,010,Tukora Gábor,-1
+02,02,011,Lovasné Parczen Gabriella Anna,-1
+02,02,012,Kulcsár Jánosné,16
+02,02,013,Rajczi Klára,53
+02,03,001,Dr. Hargitai János György,28
+02,03,002,Szőcs Norbert,30
+02,03,003,Lukács János,11
+02,03,004,Bosnyák Attila András,45
+02,03,005,Horváth József,37
+02,03,006,Lakatos Csaba,41
+02,03,007,Szaksz Adrienn Zsanett,05
+02,03,008,Prim Géza,-1
+02,03,009,Kóródiné Sárközi Rita,27
+02,03,010,Lőrinczné Németh Marianna Sarolta,-1
+02,03,011,Antal-Haszonics Hajnalka,16
+02,03,012,Orsós Erzsébet,31
+02,03,013,Buzgó Krisztina,-1
+02,03,014,Mihálovics Ibolya,-1
+02,03,015,Winkler Roland,-1
+02,04,001,Nagy Csaba,28
+02,04,002,Dr. Vass Péter,20
+02,04,003,Andrics Aliz Mária,30
+02,04,004,Angyal Károly Tibor,45
+02,04,005,Iván Petra Kinga,18
+02,04,006,Gergely Attila,09
+02,04,007,Orbán Kálmán Péter,37
+02,04,008,Balázs Gréta Nikolett,41
+02,04,009,Rajnai Attila,38
+02,04,010,Bihari Márk,27
+02,04,011,Ordas József,-1
+02,04,012,Németh István,-1
+02,04,013,Kozmáné Szenttamási-Nagy Klára,-1
+02,04,014,Fazakas András,05
+02,04,015,Baráth Józsefné,23
+02,04,016,Antal Gábor,16
+02,04,017,Hidalmási Dávid Zoltán,13
+02,04,018,Resch Éva Anna,-1
+02,04,019,Gálné Szerző Magdolna,-1
+02,04,020,Mahmood Vanda,31
+02,04,021,Paizs Béla Endre,-1
+02,04,022,Matula Gergely József,-1
+02,04,023,Alpár György Zoltán,-1
+03,01,001,Dr. Salacz László,28
+03,01,002,Lejer Zoltán,30
+03,01,003,Vágó Gábor,45
+03,01,004,Szőkéné Kopping Rita,11
+03,01,005,Szarvas Koppány Bendegúz,09
+03,01,006,Brem László,05
+03,01,007,Dr. Károlyi Zoltán György,-1
+03,01,008,Tormási György,23
+03,01,009,Iváncsó Anikó,-1
+03,02,001,Dr. Zombor Gábor Zoltán,28
+03,02,002,Radics Tivadar,30
+03,02,003,Király József,20
+03,02,004,Dr. Tóth Szilárd,45
+03,02,005,Bodrozsán Alexandra,09
+03,02,006,Vidám Mária,05
+03,02,007,Csernus Viktorné,37
+03,03,001,Font Sándor,28
+03,03,002,Suhajda Krisztián,30
+03,03,003,Dr. Angeli Gabriella,20
+03,03,004,Kerpács Rezső,45
+03,03,005,Környei Balázs András,09
+03,03,006,Tóth Tibor,-1
+03,03,007,Nyutali Norbert,05
+03,03,008,Csatlós Gábor,13
+03,03,009,Kárpáti Róbert,53
+03,03,010,Kőrös Gusztáv Tibor,-1
+03,03,011,Rostás Attila,15
+03,03,012,Jakab Gáborné,-1
+03,03,013,Jakab László József,16
+03,03,014,Lakatos Ferenc,49
+03,04,001,Lezsák Sándor István,28
+03,04,002,Kollár László,30
+03,04,003,Horváth Tamás Norbert,20
+03,04,004,Kis-Szeniczey Kálmán,45
+03,04,005,Bodor Sándor,18
+03,04,006,Tabajdi Péter,09
+03,04,007,Szimandl Noémi,41
+03,04,008,Borbásné Keresztes Márta,37
+03,04,009,Kiss Viktor,23
+03,04,010,Gál László Szabolcs,31
+03,04,011,Gál Róbert Zoltán,16
+03,05,001,Bányai Gábor Elemér,28
+03,05,002,Farkas Gergely,30
+03,05,003,Molnár László,11
+03,05,004,Midi Melánia Mirabella,45
+03,05,005,Takács Zoltán,09
+03,05,006,Németh Szilveszter,-1
+03,05,007,Szabadi István,-1
+03,05,008,Balla Ivett Gizella,05
+03,05,009,Radics Károly,53
+03,05,010,Tián Pál László,-1
+03,05,011,Kolompár Titanilla,49
+03,05,012,Burai Martin,-1
+03,06,001,Zsigó Róbert Vilmos,28
+03,06,002,Grünfelder Zoltán Ferenc,30
+03,06,003,Hajdú Miklós,20
+03,06,004,Ikotity István,45
+03,06,005,Béni Kornél József,09
+03,06,006,Almási Terézia,41
+03,06,007,Kalapos Mária,37
+03,06,008,Mányoki Réka,05
+03,06,009,Zsemberiné Katona Margit Erika,53
+03,06,010,Sánta Olivér,49
+03,06,011,Antal Krisztián,-1
+03,06,012,Dinókné Kőrös Anita,16
+03,06,013,Tumó György,-1
+03,06,014,Kurucz Nikolett,-1
+04,01,001,Herczeg Tamás József,28
+04,01,002,Kocziha Tünde,30
+04,01,003,Nagy-Huszein Tibor,11
+04,01,004,Kovács Katalin Ildikó,45
+04,01,005,Almási István,09
+04,01,006,Babinszki Péter Pál,18
+04,01,007,Szegedi Éva,41
+04,01,008,Faragó Anett,-1
+04,01,009,Frülich Nóra,05
+04,01,010,Csurár Ibolya,-1
+04,01,011,Szegedi Zoltán,13
+04,01,012,Zsibrita András,-1
+04,01,013,Sarvak Robert,23
+04,01,014,Juhász István Richárd,16
+04,01,015,Megyeri Kitti,31
+04,01,016,Szabó Attila,49
+04,01,017,Lakatos Erika,-1
+04,01,018,Kovács Sabrina,-1
+04,01,019,Serbné Dobi Katalin Erzsébet,-1
+04,02,001,Dankó Béla,28
+04,02,002,Samu Tamás Gergő,30
+04,02,003,Dr. Kondé Gábor,11
+04,02,004,Bencsik Mihály,45
+04,02,005,Babinszki Bence,09
+04,02,006,Ásós Tibor,27
+04,02,007,Fábián Kata Ildikó,41
+04,02,008,Oláhné Seres Timea Mária,-1
+04,02,009,Csuta Éva Edit,05
+04,02,010,Sarvak-Iván Ildikó,23
+04,02,011,Gombos Jenő,-1
+04,02,012,Lakatos Erika,13
+04,02,013,Tóth István Zoltánné,14
+04,02,014,Béres József,52
+04,02,015,Husvéth Gabriella,53
+04,02,016,Csömör Ágostonné,31
+04,02,017,Rádai Jenőné,22
+04,02,018,Mezei Éva,-1
+04,02,019,Mezei Tibor,-1
+04,02,020,Pereiné Vékony Ilona,16
+04,02,021,Rádai Éva,15
+04,02,022,Jónás Zoltánné,-1
+04,02,023,Rádai Alex,-1
+04,02,024,Balogh Mónika,49
+04,02,025,Farkas Rebeka,-1
+04,02,026,Bátori Tilla Beáta,29
+04,02,027,Balogh Sándor,-1
+04,02,028,Fábián Csaba János,-1
+04,02,029,Kerekes Anikó,-1
+04,02,030,Szilágyi Renáta,-1
+04,03,001,Dr. Kovács József Dezső,28
+04,03,002,Dr. Dévényi-Dabrowsky Géza Dániel,30
+04,03,003,Pluhár János László,20
+04,03,004,Szabó László,45
+04,03,005,Nagy Zoltán,09
+04,03,006,Kásler Árpád,-1
+04,03,007,Kis Mónika,41
+04,03,008,Oláh Zsolt,-1
+04,03,009,Rostás Benjámin,13
+04,03,010,Ficz Gyula,27
+04,03,011,Molnár Kitti,15
+04,03,012,Süveges Bernadett,-1
+04,03,013,Nagy Norbert,53
+04,03,014,Balogh Krisztián,49
+04,03,015,Vasas Mónika,16
+04,03,016,Buza Márk,31
+04,03,017,Fábián Tibor,-1
+04,03,018,Jakab Ildikó,-1
+04,03,019,Vojtela Enikő,29
+04,03,020,Jakab Evelin,-1
+04,03,021,Rádai Cristopher,22
+04,03,022,Tóth Róbert Tamás,-1
+04,04,001,Simonka György,28
+04,04,002,Dr. Szabó Ervin,30
+04,04,003,Füvesi Sándor,20
+04,04,004,Németh Sándor Dávid,45
+04,04,005,Bod Tamás,38
+04,04,006,Sebők Éva,09
+04,04,007,Gál Ferenc,37
+04,04,008,Kecskeméti Zsuzsanna,-1
+04,04,009,Palkó Noémi,05
+04,04,010,Faragó Zoltán,-1
+04,04,011,Bodóczki Imre,23
+04,04,012,Németh Norbert Gedeon,-1
+04,04,013,Tóth Zoltánné,-1
+04,04,014,Turó Zsigmond Jenő,13
+04,04,015,Seres Róbert,49
+04,04,016,Dr. Turcsán Zsolt Attila,-1
+04,04,017,Bátori Tibor Győzőné,52
+04,04,018,Hegedűs Rebeka Friderika,31
+04,04,019,Balogh Menyhértné,53
+04,04,020,Csurár János,-1
+04,04,021,Faragó Lajos,27
+04,04,022,Nagyné Kovács Marianna,22
+04,04,023,Rácz Erika,16
+04,04,024,Nagy Alíz,15
+04,04,025,Csurár József,-1
+04,04,026,Kálmándi Nándor,29
+04,04,027,Szendrei Szilvia,-1
+04,04,028,Kovács Magdolna,-1
+04,04,029,Mezei Roland Mihály,-1
+05,01,001,Csöbör Katalin,28
+05,01,002,Jakab Péter Dénes,30
+05,01,003,Dr. Debreczeni József,11
+05,01,004,Fodor Zoltán,-1
+05,01,005,Csoma László,45
+05,01,006,Szopkó Tibor,09
+05,01,007,Orosz Imre Tibor,37
+05,01,008,Molnár Péter,-1
+05,01,009,Pacsuta Istvánné,41
+05,01,010,Simon László,16
+05,01,011,Tóth György István,27
+05,01,012,Vágó Norbert,23
+05,01,013,Kovács László,31
+05,01,014,Munkácsi Miklós Gábor,14
+05,01,015,Hallgató László,52
+05,01,016,Gulyás Ferenc,15
+05,01,017,Horváth Amanda,13
+05,01,018,Király Zsolt Ferenc,-1
+05,01,019,Miczi Róbert,53
+05,01,020,Vargáné Papp Judit,-1
+05,01,021,Pusztai Gergő,-1
+05,01,022,Gönczi Pál,29
+05,01,023,Góbis József Tamás,-1
+05,01,024,Török Enikő,-1
+05,01,025,Szitai Béláné,-1
+05,01,026,Oláh Benjámin,-1
+05,02,001,Hubay György,28
+05,02,002,Dr. Varga László,20
+05,02,003,Pakusza Zoltán,30
+05,02,004,Dudás Norbert László,09
+05,02,005,Cseh László Sándor,-1
+05,02,006,Fülöp József Istvánné,37
+05,02,007,Ignácz Csaba,41
+05,02,008,Botos Ferenc,27
+05,02,009,Bendik Tamás,23
+05,02,010,Fekete Márk,14
+05,02,011,Fodor Viktória Éva,13
+05,02,012,Dányiné Lakatos Zsanett,-1
+05,02,013,Kemény Anikó,15
+05,02,014,Galyas Nikoletta,53
+05,02,015,Kormos Károly János,-1
+05,02,016,Kovács Imre József,22
+05,02,017,Dányi Józsefné,-1
+05,02,018,Kovács Marcell,-1
+05,02,019,Szakos Zoltán,16
+05,02,020,Bari Andrásné,-1
+05,02,021,Lakatos Krisztián,-1
+05,02,022,Doszpoly Botond László,45
+05,03,001,Riz Gábor,28
+05,03,002,Farkas Péter Barnabás,30
+05,03,003,Varga Gergő,11
+05,03,004,Koleszár István,45
+05,03,005,Kónya Béla,37
+05,03,006,Kovács József,09
+05,03,007,Báder József,38
+05,03,008,Gyuricska István,05
+05,03,009,Beri Csaba,15
+05,03,010,Lakatos László Leon,41
+05,03,011,Lázi Attila,-1
+05,03,012,Kissunyi István,23
+05,03,013,Kovács Sándor Ottó,-1
+05,03,014,Ádám Krisztián,31
+05,03,015,Horváth Marcell,13
+05,03,016,Dányi Alex,-1
+05,03,017,Kovács Ágnes,14
+05,03,018,Ribárszki Anna,52
+05,03,019,Káló János,53
+05,03,020,Harkály Zsolt,-1
+05,03,021,Gulyásné Gulyás Beáta,-1
+05,03,022,Bakos Klaudia,16
+05,03,023,Harkály Csaba,-1
+05,03,024,Molnár Sándor,-1
+05,03,025,Jaskó Dániel,-1
+05,03,026,Kissné Eőry Mária,29
+05,03,027,Imriné Pál Jusztina,-1
+05,03,028,Gunia Nikoletta,-1
+05,03,029,Káló Zsoltné,-1
+05,03,030,Skultéty Roland,-1
+05,03,031,Aradi Dániel,-1
+05,04,001,Demeter Zoltán,28
+05,04,002,Egyed Zsolt,30
+05,04,003,Gúr Nándor László,20
+05,04,004,Üveges Gábor,45
+05,04,005,Győri Gyula,09
+05,04,006,Kardos Mihály,37
+05,04,007,Glonczi Anita,27
+05,04,008,Dr. Rigó István,-1
+05,04,009,Molnár Mária,41
+05,04,010,Grespik Larisza,-1
+05,04,011,Elek Zsófia Anna,38
+05,04,012,Laczkó Lászlóné,-1
+05,04,013,Cseh Tibor,23
+05,04,014,Forray Zsolt,05
+05,04,015,Kótai Natália Ágnes,-1
+05,04,016,Zsoldos Zsolt József,13
+05,04,017,Galyas Renáta,53
+05,04,018,Kriston Zoltán,31
+05,04,019,Rácz-Baranyai Julianna,14
+05,04,020,Moczó Csilla,-1
+05,04,021,Ragályi János,52
+05,04,022,Horváth Henrietta,-1
+05,04,023,Kulin Beáta,22
+05,04,024,Ortó Gyula,16
+05,04,025,Lukács Attila,-1
+05,04,026,Nagy Eleonóra,-1
+05,04,027,Kiss Mihály,-1
+05,04,028,Horváth Tamás,-1
+05,04,029,Vizi Janka Erika,-1
+05,04,030,Szegőné Kiss Tímea,-1
+05,05,001,Dr. Hörcsik Richárd,28
+05,05,002,Mikola Gergely,30
+05,05,003,Köteles László,45
+05,05,004,Zaveczki Tibor,11
+05,05,005,Budai Gábor Zoltán,27
+05,05,006,Pencz András Soma,09
+05,05,007,Melegh Károly,-1
+05,05,008,Székely Ferenc,23
+05,05,009,Szabó Mihály,38
+05,05,010,Horváth Dezső,37
+05,05,011,Nótár Zoltán,-1
+05,05,012,Galyas Dorina,53
+05,05,013,Zádori Péter,49
+05,05,014,Dancsó János Tamás,-1
+05,05,015,Horváth Jenő,15
+05,05,016,Kindrusz-Zsiros Viktória,41
+05,05,017,Pataky Klaudia,05
+05,05,018,Taksásné Nagy Zsuzsanna,14
+05,05,019,Horváth András,22
+05,05,020,Mihály Viktória,31
+05,05,021,Beke Tibor,13
+05,05,022,Horváth Dániel,-1
+05,05,023,Balogh Marianna,-1
+05,05,024,Győrfi Zoltán,-1
+05,05,025,Juhász László,16
+05,05,026,Szemán Miklós,-1
+05,05,027,Galyas Róbert,-1
+05,05,028,Balázsné Horváth Szandra,-1
+05,05,029,Ulicsni Bianka,-1
+05,06,001,Koncz Ferenc,28
+05,06,002,Biró László,30
+05,06,003,Pap Zsolt,20
+05,06,004,Dr. Tarnai Gábor Elemér,45
+05,06,005,Rontó Oszkárné,27
+05,06,006,Pacsuta Márk,41
+05,06,007,Sóváriné Bukta Erika,-1
+05,06,008,Dr. Jakab Rita,23
+05,06,009,Mogyorósi Anikó,05
+05,06,010,Herczeg Orsolya,13
+05,06,011,Ádám Zoltán,14
+05,06,012,Kozma János,31
+05,06,013,Kiss János,52
+05,06,014,Szukenyik Klaudia,-1
+05,06,015,Kindák Zoltán,29
+05,06,016,Dányi Zoltán,53
+05,06,017,Irhás György,-1
+05,06,018,Kozma-Tóth Zsanett,16
+05,06,019,Balázs Erik,-1
+05,07,001,Tállai András László,28
+05,07,002,Lukács Attila,30
+05,07,003,Kormos Anna,20
+05,07,004,Ambrus Gyöngyi,45
+05,07,005,Dr. Szücs Lajos,37
+05,07,006,Juhász Pál,41
+05,07,007,Kiss Tamás,38
+05,07,008,Ambrusné Salap Szilvia,-1
+05,07,009,Szilágyi Sándor,23
+05,07,010,Ládi István,27
+05,07,011,Nagy Richárd,13
+05,07,012,Tokár Andrásné,14
+05,07,013,Kaiserné Soós Bernadett,16
+05,07,014,Bial József,52
+05,07,015,Katona Anett,31
+05,07,016,Fritsch Ferencné,-1
+05,07,017,Lakatos István,-1
+05,07,018,Bruncz Piroska,29
+05,07,019,Száraz Istvánné,-1
+05,07,020,Kovács Péter,-1
+05,07,021,Sebők Alexandra,-1
+05,07,022,Farkas István,-1
+05,07,023,Nyerges József,-1
+06,01,001,Szabó Sándor,20
+06,01,002,Bartók Csaba,28
+06,01,003,Tóth Péter,30
+06,01,004,Bodrog Zoltán,45
+06,01,005,Pál Anna Viktória,18
+06,01,006,Mihálik Edvin Máté,09
+06,01,007,Kovács Zsófia,41
+06,01,008,Ottlakán Péter,13
+06,01,009,Király Renáta,53
+06,01,010,Kozák Dávid,27
+06,01,011,Kovácsné Pácsa Tünde,16
+06,01,012,Nyári-Nagy Ildikó,-1
+06,02,001,B Nagy László,28
+06,02,002,Joób Márton,20
+06,02,003,Fackelmann István,30
+06,02,004,Dr. Tessényi Judit,45
+06,02,005,Pose Rozalinda,18
+06,02,006,Boros-Gyevi Gergely,09
+06,02,007,Györgyey János,38
+06,02,008,Krizsán Klára,14
+06,03,001,Farkas Sándor,28
+06,03,002,Szabó Zoltán Ferenc,30
+06,03,003,Dr. Eörsi Mátyás,11
+06,03,004,D'Elia Viktor Zoltán,45
+06,03,005,Hegedűs Barnabás,09
+06,03,006,Ornyik Imre,-1
+06,03,007,Dombi Sándor Gábor,38
+06,03,008,Dr. Bene Gábor Sándor,-1
+06,03,009,Mihály József Tibor,23
+06,03,010,Bartók Gyula Szilveszter,14
+06,03,011,Demeter István,49
+06,03,012,Gila Ádám,52
+06,03,013,Kasler Sándor,-1
+06,03,014,Mihály Alexandra,27
+06,03,015,Rostás Dávid Tivadar,-1
+06,03,016,Tusz Andrea,-1
+06,04,001,Dr. Lázár János,28
+06,04,002,Dr. Kiss Attila,30
+06,04,003,Rója István,20
+06,04,004,Pongrácz Gergely Béla,45
+06,04,005,Farkas Tamás,18
+06,04,006,Szimandl János,41
+06,04,007,Nagy Gyula Imréné,37
+06,04,008,Kaszab Zsolt István,05
+06,04,009,Szimandlné Nagy Ibolya,16
+06,04,010,Szimandl Tamás,31
+06,04,011,Jakab Tamás István,09
+07,01,001,Vargha Tamás János,28
+07,01,002,Ráczné Földi Judit,11
+07,01,003,Tóth Nóra Timea,30
+07,01,004,Rákosi Judit,45
+07,01,005,Vágner Nándor Olivér,41
+07,01,006,Erdős Ferenc,37
+07,01,007,Botos Gergő,23
+07,01,008,Bertók-Varga Viktória,31
+07,01,009,Bernáth Anett,16
+07,01,010,Lakatos Viktor,-1
+07,01,011,Jávor Judit,-1
+07,01,012,Pintér András Gábor,09
+07,02,001,Törő Gábor,28
+07,02,002,Fazakas Attila Levente,30
+07,02,003,Horváth András Tibor,20
+07,02,004,Perneczky László,45
+07,02,005,Tóth Péter,09
+07,02,006,Takácsné Vágó Viktória Karmen,41
+07,02,007,Veres Péter,37
+07,02,008,Kotsis Krisztina Dóra,31
+07,02,009,Vágó Csaba Zoltán,16
+07,02,010,Pusztai Zoltán,-1
+07,03,001,Tessely Zoltán Károly,28
+07,03,002,Varga László Béla,30
+07,03,003,Szilágyi László,20
+07,03,004,Szatmári Ildikó,45
+07,03,005,Molnár Dániel,09
+07,03,006,Horváth Levente,13
+07,03,007,Győri Zoltán,23
+07,03,008,Fehér Norbert,16
+07,04,001,Pintér Tamás,30
+07,04,002,Dr. Galambos Dénes,28
+07,04,003,Mezei János Zsolt,11
+07,04,004,Illéssy István,45
+07,04,005,Kaszó Róbert,09
+07,04,006,Csajbók Lóránt Ákos,37
+07,04,007,Dóczi Zsuzsanna,05
+07,04,008,Kovács János,-1
+07,04,009,Dankó Lajos,53
+07,04,010,Szele Zoltán,16
+07,04,011,Maár Tünde,31
+07,04,012,Szalai Mária,49
+07,04,013,Dankó István,15
+07,04,014,Dankóné Balog Ilona,-1
+07,04,015,Környei-Papp Tamás,-1
+07,05,001,Varga Gábor,28
+07,05,002,Árgyelán János,30
+07,05,003,Szilveszterné Nyuli Ilona,11
+07,05,004,Lapos Péter,45
+07,05,005,Szigetvári Viktor,38
+07,05,006,Berényi Imre,37
+07,05,007,Vitéz-Farkas Ferenc,-1
+07,05,008,Rozmán Tamás,23
+07,05,009,Horváth Krisztián,13
+07,05,010,Huszti Józsefné,-1
+07,05,011,Pekács Milán,-1
+07,05,012,Dudás Albert,53
+07,05,013,Tóth Csaba,16
+07,05,014,Ulveczki Réka,-1
+07,05,015,Hegedüs Csaba,49
+07,05,016,Kolompár László,27
+07,05,017,Kővári Márk,-1
+07,05,018,Kolompár Krisztina,-1
+07,05,019,Németh István,15
+07,05,020,Góman Erika,-1
+07,05,021,Kerekes Attila,-1
+07,05,022,Majláth László,-1
+07,05,023,Dajbukát Balázs,-1
+07,05,024,Kolompár Attila,-1
+07,05,025,Horváth Sándor,-1
+08,01,001,Simon Róbert Balázs,28
+08,01,002,Glázer Tímea,11
+08,01,003,Fodor Roland Alexander,30
+08,01,004,Jenei Ferenc,45
+08,01,005,Molnár József,09
+08,01,006,Szőke Hedvig Erzsébet,41
+08,01,007,Horváth Éva,-1
+08,01,008,Milkovics Attila,37
+08,01,009,Finta Violetta,-1
+08,01,010,Csonka Mihály,-1
+08,01,011,Kelemen István Péter,23
+08,01,012,Balogh Gyula,49
+08,01,013,Tóth Máté,13
+08,01,014,Dobai János Iván,31
+08,01,015,Regdon Erika,16
+08,01,016,Tivadari Mária,53
+08,01,017,Ábrahám Tibor,-1
+08,01,018,Varga Márk,38
+08,02,001,Kara Ákos,28
+08,02,002,Dr. Menyhárt Miklós,30
+08,02,003,Greguss András,20
+08,02,004,Takács András,45
+08,02,005,Liszi Norbert,09
+08,02,006,Pongráczné Truczán Matild Katalin,41
+08,02,007,Mészáros Károly,13
+08,02,008,Farsang Edit Mária,14
+08,02,009,Szelenszkyné Mónus Éva,52
+08,02,010,Szabó János,-1
+08,02,011,Tóth Viktória,29
+08,02,012,Szőke Géza,31
+08,02,013,Pintérné Fejes Edina Katalin,16
+08,02,014,Szendi Gábor,22
+08,02,015,Galó József,-1
+08,02,016,Szomódi Zsuzsanna,53
+08,02,017,Huszár-Kiss Szabina,-1
+08,03,001,Gyopáros Alpár Ádám,28
+08,03,002,Magyar Zoltán,30
+08,03,003,Szabó Zoltán Ferenc,11
+08,03,004,Molnár Ferenc,45
+08,03,005,Budai Zsaklin,09
+08,03,006,Csóka Richárd,05
+08,03,007,Farkas István Zoltán,13
+08,03,008,Karaffa László,31
+08,03,009,Bedecs Amália,16
+08,04,001,Barcza Attila,28
+08,04,002,Dr. Brenner Koloman,30
+08,04,003,Póczik Roland,20
+08,04,004,Szakács Gyula,45
+08,04,005,Supka-Kovácsné Holzhofer Tünde Gabriella,09
+08,04,006,Tichy-Rács József,18
+08,04,007,Guba Anikó,05
+08,04,008,Babos Zoltán,31
+08,04,009,Horváth Skolasztika,13
+08,04,010,Nyúl-Tóth Gábor,53
+08,04,011,Kádár Katalin Margit,16
+08,05,001,Dr. Nagy István,28
+08,05,002,Jávor Miklós,30
+08,05,003,Bogyai Zsolt,20
+08,05,004,Goda Bálint Zsolt,45
+08,05,005,Nagy Péter Krisztián,18
+08,05,006,Nagy Ádám,37
+08,05,007,Deschelak Károly Ferenc,38
+08,05,008,Kuzmits Ferenc,41
+08,05,009,Márkus János,-1
+08,05,010,Oláh Cintia Virgínia,-1
+08,05,011,Tivadari Zsuzsanna,53
+08,05,012,Gősi Melinda,13
+08,05,013,Deák János,-1
+08,05,014,Pongrácz Szimonetta,31
+08,05,015,Pintér Zoltán,16
+08,05,016,Joó András,-1
+08,05,017,Puter Ferenc,-1
+09,01,001,Kósa Lajos,28
+09,01,002,Gulyásné Dr. Gurmai Zita Tünde,20
+09,01,003,Herpergel Róbert,30
+09,01,004,Murguly Mátyás,45
+09,01,005,Horváth Zoltán,09
+09,01,006,Kozma Attila Mátyás,37
+09,01,007,Gyányiné Dudás Mária Ildikó,23
+09,01,008,Szűcs Sándor,31
+09,01,009,Pásku András,22
+09,01,010,Farkas Tibor,16
+09,01,011,Antal Dániel,-1
+09,01,012,Lakatos-Balog József,-1
+09,01,013,Kiss Evelin,-1
+09,01,014,Dr. Szegedi István,38
+09,02,001,Dr. Pósán László,28
+09,02,002,Kőszeghy Csanád Ábel,30
+09,02,003,Varga Zoltán Imre,11
+09,02,004,Görög Jenő,45
+09,02,005,Mándi László,09
+09,02,006,Szabados István,18
+09,02,007,Dr. Orosz Géza Tamás,38
+09,02,008,Varga Imre,37
+09,02,009,Orosz Attila,23
+09,02,010,Apáti-Gárdonyi Edina,16
+09,02,011,Nyiri László Ernő,-1
+09,02,012,Szabó Ferenc,22
+09,02,013,Fegyverneki László,-1
+09,03,001,Tasó László,28
+09,03,002,Csikai József,30
+09,03,003,Káposznyák István,11
+09,03,004,Kiss Tamás Péter,45
+09,03,005,Kosztin Mihály,38
+09,03,006,Lakatos Árpád,09
+09,03,007,Gottdiener Éva,41
+09,03,008,Hortó József,27
+09,03,009,Dr. Nagy Attila,23
+09,03,010,Talpas János,-1
+09,03,011,Varga Zsolt László,14
+09,03,012,Gál József,-1
+09,03,013,Lendvai Bátor Zsolt,49
+09,03,014,Szepesi Gábor Attila,31
+09,03,015,Balogh Ákos Istvánné,16
+09,03,016,Menyhért Attila,15
+09,03,017,Tóth Sándorné,52
+09,03,018,Nagy József,22
+09,03,019,Égerháziné Zubály Ibolya,29
+09,04,001,Dr. Vitányi István József,28
+09,04,002,Keresztesy Gergő,30
+09,04,003,Lencsésné Gál Mária Éva,20
+09,04,004,Dr. Majoros Imre,45
+09,04,005,Buzinkay György Ferenc,09
+09,04,006,Edelényiné Nagy Mária,37
+09,04,007,Varga Zita,14
+09,04,008,Megyesi Károly,23
+09,04,009,Török Beatrix,13
+09,04,010,Nagyné Biró Erika,22
+09,04,011,Rézmüves Anasztázia,-1
+09,04,012,Kovácsné Csatári Éva,53
+09,04,013,Burai Zoltánné,15
+09,04,014,Horváth Gyula,-1
+09,04,015,Oláh Edit,29
+09,05,001,Bodó Sándor,28
+09,05,002,Rigán István,30
+09,05,003,Dede Tamás,20
+09,05,004,Radics Péter,45
+09,05,005,Kovács Imre Krisztián,09
+09,05,006,Örvendi Cintia Nóra,05
+09,05,007,Drotár Adrienn,-1
+09,05,008,Sipos Sándor,37
+09,05,009,Budaházy Áron,23
+09,05,010,Marosi Mónika,-1
+09,05,011,Horváth Tibor,-1
+09,05,012,Szemők Zoltán István,38
+09,05,013,Lakatos János,27
+09,05,014,Cseri Melinda,29
+09,05,015,Kárai Imre,-1
+09,05,016,Makula Krisztián,-1
+09,05,017,Kovács Klaudia Éva,53
+09,05,018,Lakatos Miklós Erik,-1
+09,05,019,Oláh Dávid,-1
+09,05,020,Glatz János,13
+09,05,021,Varga Réka,-1
+09,05,022,Balogh Lajos,-1
+09,05,023,Mikula Erzsébet Tímea,-1
+09,05,024,Lakatos Gizella Brigitta,-1
+09,05,025,Kovács Katalin,-1
+09,06,001,Dr. Tiba István Csaba,28
+09,06,002,Demeter Pál,30
+09,06,003,Csige Tamás,20
+09,06,004,Tóth Tamás,45
+09,06,005,Kovács Roland,09
+09,06,006,Dobány László,37
+09,06,007,Pintér Zsolt,41
+09,06,008,Daróczi Sándor,-1
+09,06,009,Balogh Bettina,27
+09,06,010,Szitai István,15
+09,06,011,Andorkó László,13
+09,06,012,Kiss Ferencné,23
+09,06,013,Papp Csilla,49
+09,06,014,Kiss Szabolcs,22
+09,06,015,Vadas Erika,-1
+09,06,016,Mezei Alex,53
+09,06,017,Támcsu Erzsébet,-1
+09,06,018,Apáti József,16
+09,06,019,Kovács Máté,-1
+10,01,001,Dr. Nyitrai Zsolt Péter,28
+10,01,002,Mirkóczki Ádám,30
+10,01,003,Kertészné Kormos Noémi Edit,11
+10,01,004,Komlósi Csaba,45
+10,01,005,Dr. Csorba László,-1
+10,01,006,Várady Zoltán,18
+10,01,007,Vámos Csaba István,-1
+10,01,008,Molnár István,41
+10,01,009,Varga Anikó Csilla,23
+10,01,010,Komora Viktória,05
+10,01,011,Biró Katalin,14
+10,01,012,Lajtos Boglárka,-1
+10,01,013,Malacsik Dénes,15
+10,01,014,Dr. Kovács Krisztián,22
+10,01,015,Bátori Tamás,-1
+10,01,016,Ragályi Jánosné,52
+10,01,017,Déri Jolán Erzsébet,16
+10,01,018,Berecz Anett,-1
+10,01,019,Tóth Zoltán,09
+10,01,020,Barkóczi Nikoletta,-1
+10,01,021,Barkóczi Géza,27
+10,01,022,Tokár Zsolt,-1
+10,02,001,Horváth László Dezső,28
+10,02,002,Vona Gábor,30
+10,02,003,Orosz Bálint János,20
+10,02,004,Reichenberger János Gyula,45
+10,02,005,Réz Ágnes,38
+10,02,006,Pocsai István Zoltán,41
+10,02,007,Búzás Mónika Anna,05
+10,02,008,Szőcsi Lajos,15
+10,02,009,Nagy Gábor Elemér,-1
+10,02,010,Birtalan József,16
+10,02,011,Hegedűs Dávid,52
+10,02,012,Gazsi Henrietta,31
+10,02,013,Töviskesné Dsupin Judit Ibolya,-1
+10,02,014,Zvara Zsolt,22
+10,02,015,Suha Béláné,-1
+10,02,016,Kalcsó Jenő,14
+10,03,001,Szabó Zsolt,28
+10,03,002,Sneider Tamás,30
+10,03,003,Tóth Norbert,20
+10,03,004,Tóth Norbert,45
+10,03,005,Déri Tibor,09
+10,03,006,Kovács Rita,41
+10,03,007,Földi Dániel Jenő,31
+10,03,008,Erdős Mihály János,-1
+10,03,009,Jambrik Gézáné,52
+10,03,010,Kiss Gábor,16
+10,03,011,Galcsik Zsanett,53
+10,03,012,Bakos János Ignác,-1
+10,03,013,Forgó Miklós István,22
+10,03,014,Rézműves Róbert,15
+10,03,015,Marinka-Gonda Lilla,14
+11,01,001,Dr. Kállai Mária,28
+11,01,002,Dr. Csikós Attila Ákos,30
+11,01,003,Györfi Mihály,20
+11,01,004,Dr. Kelemen István,45
+11,01,005,Szekeres Éva,09
+11,01,006,Bencsik Mihály,37
+11,01,007,Pásztor László,41
+11,01,008,Szép Tivadar,23
+11,01,009,Dr. Balog Gábor Miklós,05
+11,01,010,Vallyon Roland,-1
+11,01,011,Győre István,-1
+11,01,012,Szabó Éva,29
+11,01,013,Farkas István,27
+11,01,014,Káposztás Zsuzsanna,53
+11,01,015,Mester Erzsébet,31
+11,01,016,Pálfi Dávid,22
+11,01,017,Varga Péter Miklósné,-1
+11,01,018,Veress Erzsébet Csilla,16
+11,01,019,Farkas Olivér,-1
+11,02,001,Pócs János,28
+11,02,002,Budai Lóránt,30
+11,02,003,Dr. Gedei József,11
+11,02,004,Eszes Béla,45
+11,02,005,Csinger Marianna,18
+11,02,006,Pálffy István Mária,09
+11,02,007,Kalmár Dávid,37
+11,02,008,Urbán Imre János,38
+11,02,009,Varga Gyula,41
+11,02,010,Pethes Ferenc,-1
+11,02,011,Geiszler Tibor József,23
+11,02,012,Horváth Zoltán,-1
+11,02,013,Jámbor László,-1
+11,02,014,Dani József,27
+11,02,015,Klepács Antalné,14
+11,02,016,Farkas Zoltán,15
+11,02,017,Radics Csaba,49
+11,02,018,Oláh Pál,-1
+11,02,019,Bakos István Péterné,53
+11,02,020,Kanálos Róbert,31
+11,02,021,Zsákainé Fehér Mária,16
+11,02,022,Keskeny Ferenc,22
+11,02,023,Kerezsiné Kádár Éva Erika,29
+11,02,024,Czibak László,-1
+11,02,025,Illés Tibor,-1
+11,03,001,Kovács Sándor,28
+11,03,002,Dr. Lukács László György,30
+11,03,003,Bodó Jánosné,11
+11,03,004,Sallai Róbert Benedek,45
+11,03,005,Mikle Richárd,09
+11,03,006,Horváth Sándor,37
+11,03,007,Tóth Dezső,-1
+11,03,008,Boros István,-1
+11,03,009,Zsákai Zsigmond,23
+11,03,010,Magyar Ildikó Zsuzsánna,-1
+11,03,011,Madar Gyula Tibor,-1
+11,03,012,Csirke Rozália,-1
+11,03,013,Balla Leila Klaudia,16
+11,03,014,Burai Pálné,22
+11,03,015,Turó István,15
+11,03,016,Turó Vilmos,49
+11,03,017,Páva Bertalan,-1
+11,04,001,Boldog István,28
+11,04,002,Csányi Tamás,30
+11,04,003,Rózsa Endre,20
+11,04,004,Ecseki Virág Boglárka,45
+11,04,005,Matisz Károly István,09
+11,04,006,Szilágyi András,37
+11,04,007,Pusztai Róbert,41
+11,04,008,Pabar Gyula,23
+11,04,009,Lakatos Edit,-1
+11,04,010,Kerezsi Virág Ágnes,14
+11,04,011,Kiss Éva,-1
+11,04,012,Dani Ferenc,27
+11,04,013,Kántor Attila,31
+11,04,014,Kádár Miklós István,29
+11,04,015,Tánczos Krisztián,22
+11,04,016,Buzgán András,16
+11,04,017,Kiss Antal László,-1
+12,01,001,Bencsik János,28
+12,01,002,Fekete Miklós,20
+12,01,003,Boda Bánk László,30
+12,01,004,Körtvélyfáy Menyhért Béla,45
+12,01,005,Barna Alexandra Cintia,18
+12,01,006,Novák László,09
+12,01,007,Dr. Jakics Mónika Zsuzsanna,-1
+12,01,008,Szücs István,37
+12,01,009,Szalay László Gábor,23
+12,01,010,Estók Endre,22
+12,01,011,Fülöp Péter Ferenc,-1
+12,01,012,Czinege Balázs,-1
+12,02,001,Dr. Völner Pál,28
+12,02,002,Nunkovics Tibor,30
+12,02,003,Dr. Vadai Ágnes,11
+12,02,004,Dr. Munkácsy Béla Attila,45
+12,02,005,Papp László,18
+12,02,006,Cserép János,-1
+12,02,007,Nagy István,37
+12,02,008,Krisztián Roland Ferenc,41
+12,02,009,Szabó Ottó Ferenc,23
+12,02,010,Hammerszky Sándor,05
+12,02,011,Pogány István,16
+12,02,012,Ambrus Bernadett Annamária,-1
+12,02,013,Horváth Zoltán Péter,22
+12,03,001,Czunyiné Dr. Bertalan Judit,28
+12,03,002,Tóth Endre,30
+12,03,003,Sólyom Jöran,20
+12,03,004,Talabér Gábor,45
+12,03,005,Lakatos Béla,09
+12,03,006,Velki Dávid,18
+12,03,007,Torma Lajos,-1
+12,03,008,Kis Roland Péter,13
+12,03,009,Géringer Gyula,-1
+12,03,010,Schiller Roland,22
+13,01,001,Dr. Becsó Károly Csaba,28
+13,01,002,Cseresznyés István,30
+13,01,003,Dömsödi Gábor,45
+13,01,004,Kovács Zsolt Béla,11
+13,01,005,Betes Mona,18
+13,01,006,Nagy Attila Tibor,37
+13,01,007,Dr. Turza Csaba József,-1
+13,01,008,Tóth Csaba,09
+13,01,009,Nógrádi Nóra Sarolta,38
+13,01,010,Klajbán Róbert János,27
+13,01,011,Kubinyi Péter,-1
+13,01,012,Sárközi Lajos,-1
+13,01,013,Molnár Dávid Márk,41
+13,01,014,Farkas Csaba,-1
+13,01,015,Záhonyi József,-1
+13,01,016,Hegedűsné Széll Krisztina,14
+13,01,017,Gazsi Csaba,-1
+13,01,018,Drapcsik Tamás,23
+13,01,019,Veres Attiláné,-1
+13,01,020,Danyi Flórián,15
+13,01,021,Radics Gyuláné,-1
+13,01,022,Bercsényi Zoltán,-1
+13,01,023,Illés István,-1
+13,01,024,Tóthné Katona Anetta,52
+13,01,025,Czekó Erzsébet,16
+13,01,026,Nagy Péter,31
+13,01,027,Buri Brigitta,-1
+13,01,028,Pozsgai Dávid,-1
+13,01,029,Puporka Lajos,49
+13,01,030,Ladik Szabolcs Viktor,-1
+13,01,031,Bereczné Adorján Alexandra,-1
+13,01,032,Fényes Józsefné,-1
+13,02,001,Balla Mihály Tibor,28
+13,02,002,Dobrocsi Lénárd,30
+13,02,003,Csukáné Szerémy Andrea,20
+13,02,004,Gyenes Szilárd,45
+13,02,005,Dr. Frankfurter Zsuzsanna,37
+13,02,006,Ráczné Baranyi Georgina,-1
+13,02,007,László Magdolna,05
+13,02,008,Rácz Attila,27
+13,02,009,Susa Vendel József,53
+13,02,010,Pekár Csanád,52
+13,02,011,Mazgon Jelena,14
+13,02,012,Földiné Botos Marianna,49
+13,02,013,Jónásné Molnár Marianna,15
+13,02,014,Gazsi Richárd Boldizsár,-1
+14,01,001,Dr. Aradszki András,28
+14,01,002,Dr. Csőzik László,20
+14,01,003,Vágó Sebestyén,30
+14,01,004,Turcsán Szabolcs,45
+14,01,005,Szécsi Barbara,18
+14,01,006,Gál Alex,09
+14,01,007,Szunai Gábor Miklós,23
+14,01,008,Weith Katalin,53
+14,01,009,Kozák István Krisztián,49
+14,01,010,Marton Janka,-1
+14,02,001,Csenger-Zalán Zsolt,28
+14,02,002,Dr. Szél Bernadett,45
+14,02,003,Császárné Kollár Tímea Annamária,30
+14,02,004,Betlehem Csaba,18
+14,02,005,Kósa Sándor,-1
+14,02,006,Gelencsér András,37
+14,02,007,Anyalai Béla,27
+14,02,008,Szemző Áron Gábor,09
+14,03,001,Hadházy Sándor,28
+14,03,002,Király Miklós,11
+14,03,003,Pál Gábor,30
+14,03,004,Drávucz Zsolt Krisztián,45
+14,03,005,Spät Judit Klára,38
+14,03,006,Kövesdi Miklós Gábor,18
+14,03,007,Vásárhelyi Judit,09
+14,03,008,Abonyi Géza,-1
+14,03,009,Pálmai Ferenc,37
+14,03,010,Balogh Géza Péter,23
+14,03,011,Waszlavik Miklós György,53
+14,03,012,Holek Katalin,16
+14,03,013,Szabó Zoltán Károly,22
+14,03,014,Dima Beáta,52
+14,03,015,Bossányi Lajos Istvánné,31
+14,04,001,Dr. Rétvári Bence Máté,28
+14,04,002,Fehér Zsolt,30
+14,04,003,Matkovich Ilona Zsuzsanna,45
+14,04,004,Dr. Jakab Zoltán Attila,38
+14,04,005,Juhász Béla Róbert,09
+14,04,006,Rédai Roland,-1
+14,04,007,Simon József Ferenc,37
+14,04,008,Horchy Mihály,23
+14,04,009,Maróti Lívia Anita,14
+14,04,010,Hébel Ildikó,16
+14,04,011,Apáthy István László,-1
+14,04,012,Krauze István,11
+14,04,013,Németh Ágnes Katalin,-1
+14,05,001,Dr. Tuzson Bence Balázs,28
+14,05,002,Rónai Sándor,11
+14,05,003,Varga Zoltán Péter,30
+14,05,004,Kohut Ákos Csaba,09
+14,05,005,Sebeők Sarolta,05
+14,05,006,Hannl János,-1
+14,05,007,Fazekas Attila,22
+14,05,008,Czoma Krisztina Veronika,-1
+14,05,009,Dr. Kiss Csaba,45
+14,05,010,Dr. Vargha Nóra Mária,38
+14,06,001,Vécsey László József,28
+14,06,002,Lengyel Szilvia,45
+14,06,003,Vig János,30
+14,06,004,Makrai Zoltán,20
+14,06,005,Bősze Gábor,18
+14,06,006,Molnár László József,09
+14,06,007,Bertha Szilvia Zsuzsanna,-1
+14,06,008,Kis Imre,38
+14,06,009,Kiszel Józsefné,-1
+14,06,010,Papp János,53
+14,06,011,Gáspár György,-1
+14,06,012,Lázók Attila,-1
+14,06,013,Rácz Zsolt,15
+14,06,014,Mogyorósiné Kőhegyi Mária,14
+14,06,015,László Attila,-1
+14,06,016,Kanalas András,-1
+14,06,017,Vámos Péterné,52
+14,06,018,Bogdányi Norbert László,29
+14,07,001,Dr. Szűcs Lajos,28
+14,07,002,Sas Zoltán,30
+14,07,003,Nyeste Andrea,11
+14,07,004,Apostol Klaudia Alexandra,45
+14,07,005,Kalasovszky Bernadett,09
+14,07,006,Tóth Judit Mária,38
+14,07,007,Bagó Anita,41
+14,07,008,Bódiné Sikari Mária Magdolna,-1
+14,07,009,Kovács István,37
+14,07,010,Tamás Levente,05
+14,07,011,Lukácsi Zoltán,23
+14,07,012,Barcsik Annamária,16
+14,07,013,Sztakóné Zentai Mónika,53
+14,07,014,Magyar András,-1
+14,07,015,Tolnai Zoltán,-1
+14,07,016,Elek Roland László,-1
+14,08,001,Bóna Zoltán,28
+14,08,002,Stefanik Zsolt,20
+14,08,003,Lupa János,30
+14,08,004,Hevényiné Danics Nikoletta,45
+14,08,005,Tótok József,09
+14,08,006,Szilvási Zsolt,05
+14,08,007,Varga Imre,37
+14,08,008,Fülöp Noémi Enikő,23
+14,08,009,Lukács Gergely Márk,-1
+14,08,010,Lakatos Bálint,-1
+14,08,011,Szegedi Péter,22
+14,08,012,Ketskeméty-Rády Magdolna Margit,38
+14,09,001,Czerván György,28
+14,09,002,Bozsik József,30
+14,09,003,Török Zsolt Bernát,20
+14,09,004,Majoros Tibor,-1
+14,09,005,Szalay Sándor Géza,45
+14,09,006,Kovács Istvánné,37
+14,09,007,Mérő Péter Ferenc,38
+14,09,008,Dr. Nagyné Fehér Erzsébet,05
+14,09,009,Hernyák Balázs Gábor,23
+14,09,010,Bódi Mária Réka,14
+14,09,011,Fricz Szabolcs,22
+14,09,012,Pusoma Andrea,-1
+14,09,013,Bene Károly,29
+14,09,014,Bari Ignác,27
+14,09,015,Horváth János,15
+14,09,016,Rácz Lajos,52
+14,09,017,Látos Richárd,16
+14,09,018,Nana Zsuzsánna Franciska,-1
+14,09,019,Fraternali Krisztina,-1
+14,10,001,Pogácsás Tibor János,28
+14,10,002,Lendvay Endre,30
+14,10,003,Torzsa Sándor József,20
+14,10,004,Lutter Ferenc,45
+14,10,005,Janzsó Miklós Csaba,09
+14,10,006,Papp Roland,38
+14,10,007,Rakita Andrea Éva,05
+14,10,008,Lakos Menyhért,37
+14,10,009,Szabó Attila,23
+14,10,010,Galyas Zoltán,-1
+14,10,011,Seres Attila,15
+14,11,001,Pánczél Károly,28
+14,11,002,Magyar Péter,30
+14,11,003,Kücsön Sándor,20
+14,11,004,Török László,45
+14,11,005,Károlyi György Mihály,23
+14,11,006,Kovács Gyula,-1
+14,11,007,Szabó József,14
+14,11,008,Kovács Zsuzsanna,49
+14,11,009,Galyas István Krisztián,53
+14,11,010,Szabó Ágnes,52
+14,11,011,Jónás Sándor,-1
+14,11,012,Csukodi Béla Ernő,-1
+14,11,013,Jakab Mihály,15
+14,11,014,Bakos Bence,29
+14,11,015,Szilvási István,27
+14,11,016,Gyulai Szabolcs,-1
+14,11,017,Terkán Barabás Károly,-1
+14,11,018,Gieszer Zsolt,-1
+14,11,019,Horváth Józsefné,-1
+14,11,020,Galgóczi Péter Béla,09
+14,11,021,Virányi András,-1
+14,11,022,Katona Róbertné,-1
+14,12,001,Földi László,28
+14,12,002,Volner János,30
+14,12,003,Dr. Szüdi János,11
+14,12,004,Földi Áron,45
+14,12,005,Mucsinyi Levente,09
+14,12,006,Kis Viktor,18
+14,12,007,Kohl Antal Sándor,37
+14,12,008,Fekete-Szabó Zsolt,41
+14,12,009,Kiss Erzsébet,-1
+14,12,010,Szellő István,-1
+14,12,011,Rácz Lajos,52
+14,12,012,Bán Zsolt,16
+14,12,013,Bicskei Kálmán Vendel,27
+14,12,014,Antal Péter,-1
+14,12,015,Rácz Aliz,-1
+14,12,016,Wajand Krisztina Katalin,53
+15,01,001,Gelencsér Attila,28
+15,01,002,Miháldinecz Gábor,30
+15,01,003,Dr. László Imre,11
+15,01,004,Dr. Busa József,45
+15,01,005,Dr. Nadrai Norbert József,-1
+15,01,006,Berg Dániel Tamás,09
+15,01,007,Kerepesi Tibor,38
+15,01,008,Gelencsér Balázs,-1
+15,01,009,Hegedűs Sándor,41
+15,01,010,Fiatalos Árpád,-1
+15,01,011,Nagy Nándor Lajos,-1
+15,01,012,Lakatos Jenő Róbert,15
+15,01,013,Palásti János,53
+15,01,014,Haraszti József,27
+15,01,015,Lóth Ferenc,-1
+15,01,016,Cseh Olivér,-1
+15,01,017,Bogdán Alexandra,-1
+15,02,001,Szászfalvi László,28
+15,02,002,Ander Balázs,30
+15,02,003,Remes Gábor,11
+15,02,004,Sipos Zoltán,45
+15,02,005,Gulyás József,37
+15,02,006,Horváth Péter,-1
+15,02,007,Gyertyás Lászlóné,38
+15,02,008,Kun László Sándor,41
+15,02,009,Martin Ferenc,-1
+15,02,010,Böcsödi Barbara,-1
+15,02,011,Scsavnicsár Szabolcs,27
+15,02,012,Tóth Balázs Tamás,-1
+15,02,013,Kovács Olivér,13
+15,02,014,Horváth Balázs,16
+15,02,015,Bali Istvánné,53
+15,02,016,Babai József,-1
+15,02,017,Orsós Györgyné,22
+15,02,018,Orsós Margit,15
+15,02,019,Benkőné Slezák Judit,52
+15,03,001,Móring József Attila,28
+15,03,002,Dr. Steinmetz Ádám,30
+15,03,003,Dr. Mészáros Géza József,20
+15,03,004,Filák Péter,45
+15,03,005,Tóth Gábor,-1
+15,03,006,Szabó Lászlóné,27
+15,03,007,Buzás Benedek Géza,13
+15,03,008,Horváth András,05
+15,03,009,Dr. Szilágyi Zsolt János,16
+15,03,010,Kolesznyikov Oleg,-1
+15,03,011,Bodai Istvánné,15
+15,03,012,Fábián László,09
+15,04,001,Witzmann Mihály,28
+15,04,002,Dr. Magyar György,20
+15,04,003,Potocskáné Kőrösi Anita,30
+15,04,004,Gál Ferenc,45
+15,04,005,Nagy Dávid,09
+15,04,006,Jámbor Péter,-1
+15,04,007,Csehi Norbert Péter,53
+15,04,008,Madarász György,27
+15,04,009,Bartos-Bogdán Anita,14
+15,04,010,Kiss Péter,-1
+15,04,011,Gulyás Gábor,-1
+15,04,012,Szappanos Zsuzsanna,-1
+15,04,013,Dr. Szilágyiné Bátyi Katalin,16
+15,04,014,Antal László,29
+16,01,001,Dr. Szabó Tünde,28
+16,01,002,Csabai Lászlóné,20
+16,01,003,Lengyel Máté,30
+16,01,004,Dr. Szoboszlay György Csaba,45
+16,01,005,Babosi György,09
+16,01,006,Vajas Károly,18
+16,01,007,Dr. Gődény György,14
+16,01,008,Tóth Norbert,23
+16,01,009,Tornai Mihályné,-1
+16,01,010,Dr. Bón Borbála,-1
+16,01,011,Szepessy Zsolt László,16
+16,01,012,Balogh Artúr,27
+16,01,013,Molnár Szilárd László,52
+16,01,014,Marosi Veronika Ágnes,53
+16,01,015,Bálint József,29
+16,01,016,Lövei Csaba,38
+16,02,001,Dr. Vinnai Győző,28
+16,02,002,Dr. Fülöp Erik Sándor,30
+16,02,003,Dr. Helmeczy László,11
+16,02,004,Cselószki Tamás,45
+16,02,005,Szántó Gábor,09
+16,02,006,Nagy Tibor,23
+16,02,007,Mészáros Ferenc,-1
+16,02,008,Farkas István,27
+16,02,009,Rozsnyai Róbert,05
+16,02,010,Tóth Albert János,14
+16,02,011,Tolnai Tibor,-1
+16,02,012,Kóka Gábor,15
+16,02,013,Váradi György,53
+16,02,014,Doka Jánosné,52
+16,02,015,Treszkai Ildikó,49
+16,02,016,Kalderál Cintia,-1
+16,02,017,Nagy József,-1
+16,02,018,Ördög Panna,16
+16,02,019,Balog Evelin,-1
+16,02,020,File Józsefné,29
+16,02,021,Varga Katalin Nikoletta,-1
+16,03,001,Dr. Seszták Miklós István,28
+16,03,002,Dr. Gyüre Csaba,30
+16,03,003,Rakóczki Dénesné,11
+16,03,004,Makranczi István,45
+16,03,005,Matejka Rita,09
+16,03,006,Perdiák János,23
+16,03,007,Tóth Péter Pál,37
+16,03,008,Horváth József,-1
+16,03,009,Kántor István,41
+16,03,010,Leskó Péter,14
+16,03,011,Badzsó Beáta,27
+16,03,012,Zsigu István,-1
+16,03,013,Varga Mariann,49
+16,03,014,Szaniszló Ferenc,31
+16,03,015,Kujbus Mihályné,52
+16,03,016,Vass Szilvia,53
+16,03,017,Fodor Dezső,16
+16,03,018,Novák Sándor,-1
+16,03,019,Varga Melinda,15
+16,03,020,Molnár Zoltánné,29
+16,03,021,Papp Lászlóné,22
+16,03,022,Spekker József,-1
+16,03,023,Buzási Krisztián,-1
+16,03,024,Horváthné Szikszai Melinda,-1
+16,04,001,Dr. Tilki Attila,28
+16,04,002,Adorján Béla,30
+16,04,003,Bihari Miklós Tibor,20
+16,04,004,Tempfli József,45
+16,04,005,Hadiné Guti Ibolya,-1
+16,04,006,Lőrincz Zoltán,-1
+16,04,007,Áncsán Márton,09
+16,04,008,Nagy István Béla,37
+16,04,009,Somók Sándor,-1
+16,04,010,Ésik Attila,41
+16,04,011,Balogh Julianna,27
+16,04,012,Király Szilárd,53
+16,04,013,Jóczik Bálint,38
+16,04,014,Kiss Ferenc,23
+16,04,015,Hamza József,-1
+16,04,016,Piros László,-1
+16,04,017,Pál Vilmos,05
+16,04,018,Frank Gabriella,13
+16,04,019,Ésik Attiláné,16
+16,04,020,Boros Attila,-1
+16,04,021,Varga Beatrix,-1
+16,04,022,Szécsi Cintia,-1
+16,04,023,Dobosy Gábor Krisztián,-1
+16,04,024,Kóczé Krisztina,31
+16,04,025,Lakatos Sándor,15
+16,04,026,Váradi Antal,22
+16,04,027,Molnár Zoltán,29
+16,04,028,Balogh Tiborné,-1
+16,04,029,Demeter Jolán Zsuzsanna,49
+16,04,030,Virágh Tibor,-1
+16,05,001,Kovács Sándor,28
+16,05,002,Dr. Apáti István,30
+16,05,003,Csomáliné Rácz Éva Erika,11
+16,05,004,Tárkányi Sándor,45
+16,05,005,Magyar Péter,09
+16,05,006,Pásku Károly,37
+16,05,007,Budai Tiborné,41
+16,05,008,Kukucska György,-1
+16,05,009,Szabó Tünde,31
+16,05,010,Schachinger Zsolt,14
+16,05,011,Takács Zoltán,23
+16,05,012,Lakatos Miklós,15
+16,05,013,Ponczók István,-1
+16,05,014,Tárkányi József Árpádné,52
+16,05,015,Szász József,-1
+16,05,016,Gellért Sándor,16
+16,05,017,Horváth Antal,49
+16,05,018,Szabó Erzsébet,29
+16,05,019,Baloghné Csáki Renáta,-1
+16,05,020,Ponczók Lajos,-1
+16,06,001,Dr. Simon Miklós,28
+16,06,002,Kész Géza,30
+16,06,003,Dr. Veres János,20
+16,06,004,Czimre József,45
+16,06,005,Bankus Tibor János,09
+16,06,006,Márton Tibor,14
+16,06,007,Tóth Béla,23
+16,06,008,Varga Sándor,27
+16,06,009,Varga Zoltán,49
+16,06,010,Kiss Miklósné,22
+16,06,011,Balogh István,-1
+16,06,012,Szkita Istvánné,52
+16,06,013,Varga József,-1
+16,06,014,Demeter Jenő,53
+16,06,015,Zámbó Anna,-1
+16,06,016,Lakatos Károly,15
+16,06,017,Rácz Irén,-1
+16,06,018,Szlovák Zoltán,29
+17,01,001,Horváth István,28
+17,01,002,Dr. Hadházy Ákos Ányos,45
+17,01,003,Szabó Balázs György,30
+17,01,004,Pesti Vendel,18
+17,01,005,Nagy József,-1
+17,01,006,Farkas Gabriella,-1
+17,01,007,Pál László,05
+17,01,008,Kovács Irma Tünde,-1
+17,01,009,Burai Ferenc,22
+17,01,010,Tasch Ferenc,-1
+17,01,011,Pál Erika,-1
+17,01,012,Rácz Norbert,09
+17,01,013,Nagy Sándor,53
+17,01,014,Dr. Harangozó Tamás Attila,20
+17,02,001,Potápi Árpád János,28
+17,02,002,Fenyvesi Csaba Zsolt,30
+17,02,003,Gecséné Dr. Slárku Szilvia Zsuzsanna,11
+17,02,004,Dr. Kretz István József,45
+17,02,005,Sárdi Csaba László,09
+17,02,006,Dr. Holló Sándor Ferenc,-1
+17,02,007,Huszár Emese Katalin,41
+17,02,008,Sárközi Szabina,-1
+17,02,009,Papp Felícia,13
+17,02,010,Molnár Zsuzsanna,16
+17,02,011,Győri Lajos,27
+17,02,012,Horváth Józsefné,-1
+17,02,013,Fehér Imre,-1
+17,02,014,Bese Mátyás,-1
+17,02,015,Király István,15
+17,03,001,Süli János,28
+17,03,002,Bencze János,30
+17,03,003,Heringes Anita,20
+17,03,004,Dömötörné Solymár Orsika,45
+17,03,005,Dobosi Norbert,09
+17,03,006,Szarka Sándor,37
+17,03,007,Janecska Mihály Zoltán,23
+17,03,008,Slámer István,-1
+17,03,009,Farkas Katalin,14
+17,03,010,Fodor Judit,16
+17,03,011,Bodnár Edina,27
+17,03,012,Szalay Levente,13
+17,03,013,Szabados-Molnár Adrián,-1
+17,03,014,Demeter Krisztián,-1
+17,03,015,Csingár Eszter,22
+17,03,016,Balázs János,-1
+17,03,017,Ignácz Imre,-1
+17,03,018,Orsós Olívia,15
+17,03,019,Janó Ferenc,29
+17,03,020,Pataki György,-1
+17,03,021,Orsós Zsolt,49
+17,03,022,Király Roland,-1
+17,03,023,Pfeifer Roxána,-1
+18,01,001,Dr. Hende Csaba Károly,28
+18,01,002,Dr. Nemény András,20
+18,01,003,Balassa Péter Sándor,30
+18,01,004,Németh Ákos,45
+18,01,005,Viszlayné Pavelkovits Petra Livia,18
+18,01,006,Falta Péter Milán,09
+18,01,007,Fábián Balázs Pál,41
+18,01,008,Szakály Gábor,-1
+18,01,009,Horváth Gábor,13
+18,01,010,Bazsó Sándor János,14
+18,01,011,Megyeri László,53
+18,01,012,Vágner Gabriella,29
+18,01,013,Koller Krisztián,31
+18,01,014,Szeidel Petra,16
+18,01,015,Horváth Csaba,27
+18,01,016,Dr. Czeglédy Csaba Adrián,-1
+18,02,001,Ágh Péter,28
+18,02,002,Rába Kálmán,30
+18,02,003,Dr. Horváth Attila,20
+18,02,004,György István Péter,45
+18,02,005,Kovács Attila,09
+18,02,006,Jelinek Roland,41
+18,02,007,Tóth Sándor,23
+18,02,008,Szeidel Julianna,16
+18,02,009,Barkovics Roland,13
+18,02,010,Horváth Áron,31
+18,02,011,Szekeres Tamásné,53
+18,02,012,Bazsó Ferenc,14
+18,02,013,Horváth Mercédesz,27
+18,03,001,V.Németh Zsolt,28
+18,03,002,Bana Tibor,30
+18,03,003,Balogh Tibor,11
+18,03,004,Bogáti András,45
+18,03,005,Gerencsér Mária,09
+18,03,006,Dr. Sinkáné Vati Júlia,41
+18,03,007,Asztalos Zsolt Károly,-1
+18,03,008,Beke Balázs,13
+18,03,009,Holtai Imre,53
+18,03,010,Sütő János Zoltán,-1
+18,03,011,Bazsó Ferencné,14
+18,03,012,Mészáros Anetta Anikó,52
+18,03,013,Baloghné Farkas Szidónia Magdolna,27
+18,03,014,Sinka Vivien Karolin,31
+18,03,015,Hersics Gyula,-1
+18,03,016,Darcsi Natália,16
+18,03,017,Egri Zsoltné,-1
+18,03,018,Dévényi Attila,-1
+18,03,019,Kiss Roland József,-1
+18,03,020,Somogyi Dávid,-1
+19,01,001,Ovádi Péter,28
+19,01,002,Kész Zoltán,-1
+19,01,003,Dr. Varga-Damm Andrea,30
+19,01,004,Hites Viktor,45
+19,01,005,Szimmer Ákos Gábor,18
+19,01,006,Dr. Meződi János,09
+19,01,007,Nagy Éva,16
+19,02,001,Dr. Kontrát Károly,28
+19,02,002,Kepli Lajos,30
+19,02,003,Deák Istvánné,11
+19,02,004,Kiss László,09
+19,02,005,Bodroghalmi Gábor Alfréd,41
+19,02,006,Kocsis Erika,-1
+19,02,007,Csonnó Jenőné,-1
+19,02,008,Gulyás Lászlóné,53
+19,02,009,Csopják Tamás,-1
+19,02,010,Felczán Erzsébet,16
+19,02,011,Szirbek Lászlóné,-1
+19,02,012,Pillér Zsolt Márton,-1
+19,02,013,Molnár Richárdné,49
+19,02,014,Szolga-László Szindi Márta,-1
+19,02,015,Ságodi Zoltán,45
+19,03,001,Fenyvesi Zoltán Mihály,28
+19,03,002,Rig Lajos,30
+19,03,003,Kárpáti Lajos Béla,20
+19,03,004,Takács Lajos,45
+19,03,005,Pavlovics Márk Máté,18
+19,03,006,Bajcsy Bálint Endre,41
+19,03,007,Hajós Erika Ibolya,37
+19,03,008,Csonka Gergő,-1
+19,03,009,Gyécsek Ildikó,13
+19,03,010,Winkelbauer Klára,31
+19,03,011,Molnár Edina,16
+19,03,012,Király Jonatán,-1
+19,03,013,Horváth Magdolna,23
+19,04,001,Dr. Kovács Zoltán,28
+19,04,002,Töreki Milán,30
+19,04,003,Gőgös Zoltán,20
+19,04,004,Tomán Attila,45
+19,04,005,Iker Áron,09
+19,04,006,Csomai Ildikó,41
+19,04,007,Sándor Endre Géza,-1
+19,04,008,Gyécsek Dávid,13
+19,04,009,Orsós Zsolt,22
+19,04,010,Markos Róbertné,27
+19,04,011,Rákóczi Zoltán,-1
+19,04,012,Királyné Ferencz Ildikó,-1
+19,04,013,Kónya Krisztián Zsolt,16
+19,04,014,Rákóczi Richárd,-1
+19,04,015,Mészáros Róbert,-1
+19,04,016,Kohn Péter,05
+20,01,001,Vigh László,28
+20,01,002,Benke Richárd,30
+20,01,003,Góra Balázs,20
+20,01,004,Dr. Paksy Zoltán,45
+20,01,005,Kiss Ferenc,-1
+20,01,006,Fodor Zsolt,09
+20,01,007,Hozbor Aliz,13
+20,01,008,Karádi Lajosné,-1
+20,01,009,Forgács Adolfné,27
+20,01,010,Huszár Tamás Imre,22
+20,01,011,Eiles Éva,-1
+20,02,001,Manninger Jenő Vilmos,28
+20,02,002,Dr. Weller-Jakus Tamás Norbert,30
+20,02,003,Kovács Viktória,11
+20,02,004,Dr. Temesváry Tibor,45
+20,02,005,Elekes István,09
+20,02,006,Csontos Gábor,38
+20,02,007,Várnai Balázs,-1
+20,02,008,Rába Gábor,13
+20,02,009,Kun Éva,-1
+20,02,010,Bogdán László,-1
+20,02,011,Bogdán Sándor,53
+20,03,001,Cseresnyés Péter,28
+20,03,002,Zakó László,30
+20,03,003,Horváth Jácint,11
+20,03,004,Dr. Károlyi Attila József,45
+20,03,005,Dr. Polónyi Tamás Miklós,09
+20,03,006,Hollender-Lukács Anett,41
+20,03,007,Dolmányos Szilárd József,53
+20,03,008,Sütő Dávid,-1
+20,03,009,Piskor József Zoltán,16
+20,03,010,Hollender Szabolcs,31
+20,03,011,Hozbor Ádám,13
+20,03,012,Orsós László János,27
+20,03,013,Bogdán Dániel,15
+20,03,014,Szilveszter Nikolett,-1
+20,03,015,Gayer András Rikárd,-1

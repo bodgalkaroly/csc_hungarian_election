@@ -1,0 +1,81 @@
+{
+  "year": 2022,
+  "source_archive": "A2022.éviországgyűlésiválasztásjogerőseredményei.zip",
+  "source_members": {
+    "candidate_final": "Egyéni_szavazás_erjkv.xlsx",
+    "candidate_station": "Egyéni_szavazás_szkjkv.xlsx",
+    "list_station": "Listás_szavazás_szkjkv.xlsx",
+    "postal": "Levélben_leadott_szavazatok_számlálási_jkv.xlsx",
+    "national_list": "Országos_listás_eredmény.xlsx"
+  },
+  "record_counts": {
+    "constituencies": 106,
+    "candidate_metadata": 664,
+    "candidate_votes": 664,
+    "candidate_station_candidate_rows": 64223,
+    "list_metadata": 6,
+    "list_votes": 636,
+    "list_station_party_vote_rows": 61458,
+    "minority_result": 12,
+    "postal_votes": 6
+  },
+  "vote_totals": {
+    "candidate_votes": 5375688,
+    "domestic_party_list_votes": 5356391,
+    "domestic_party_list_votes_by_code": {
+      "01": 2809238,
+      "02": 1936297,
+      "03": 329651,
+      "04": 39119,
+      "05": 58670,
+      "06": 183416
+    },
+    "postal_party_list_votes": 267834,
+    "postal_party_list_votes_by_code": {
+      "01": 251468,
+      "02": 11034,
+      "03": 2836,
+      "06": 1636,
+      "04": 601,
+      "05": 259
+    },
+    "party_list_votes_domestic_plus_postal_by_code": {
+      "01": 3060706,
+      "02": 1947331,
+      "03": 332487,
+      "04": 39720,
+      "05": 58929,
+      "06": 185052
+    },
+    "national_minority_list_votes": 30635,
+    "threshold_denominator": 5654860,
+    "national_valid_list_votes_nvi": 5654860,
+    "national_minority_votes_by_code": {
+      "bolgar": 157,
+      "gorog": 232,
+      "horvat": 1760,
+      "lengyel": 281,
+      "nemet": 24630,
+      "ormeny": 163,
+      "roman": 526,
+      "ruszin": 645,
+      "szerb": 418,
+      "szlovak": 1208,
+      "szloven": 219,
+      "ukran": 396
+    }
+  },
+  "checks": {
+    "candidate_votes_match_final_oevk_results": true,
+    "domestic_plus_postal_list_votes_match_nvi_national_totals": true,
+    "candidate_metadata_vote_keys_match": true,
+    "constituencies": 106
+  },
+  "notes": [
+    "candidate_id is a deterministic two-digit sequence in the order candidates appear in the official NVI OEVK final-results table; the source archive does not provide a candidate serial in this table.",
+    "list_code is a deterministic two-digit sequence in the order party lists appear in the official NVI national list results table; it is a project join key, not an asserted NVI ballot serial.",
+    "short_name is a concise display alias derived from the official full list name because this 2022 source table does not provide a separate short-name field.",
+    "Minority-list station votes are excluded from list_votes.csv and represented in minority_result.csv, as defined in the project requirements.",
+    "Candidate affiliations are intentionally not included in candidate_metadata.csv; they belong to the separate augmentation stage."
+  ]
+}

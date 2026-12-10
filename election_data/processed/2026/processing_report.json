@@ -1,0 +1,71 @@
+{
+  "year": 2026,
+  "source_files": {
+    "candidate_zip": "Varmegye_OEVK_EGYENI_szavazokori_eredmenyek_2026.zip",
+    "list_zip": "Varmegye_Listás_szavazokori_eredmenyek_2026.zip",
+    "postal_workbook": "levelben_szavazas_eredmenyei_2026.xls",
+    "candidate_workbooks_processed": 20,
+    "list_workbooks_processed": 20
+  },
+  "record_counts": {
+    "constituencies": 106,
+    "polling_stations": 10022,
+    "candidate_metadata": 659,
+    "candidate_votes": 659,
+    "list_metadata": 5,
+    "list_votes": 530,
+    "minority_result": 12,
+    "postal_votes": 5
+  },
+  "vote_totals": {
+    "candidate_votes": 6032396,
+    "domestic_party_list_votes": 5989267,
+    "domestic_party_list_votes_by_code": {
+      "01": 50789,
+      "02": 3339527,
+      "03": 353513,
+      "04": 69767,
+      "05": 2175671
+    },
+    "postal_party_list_votes": 335595,
+    "postal_party_list_votes_by_code": {
+      "01": 1176,
+      "02": 46363,
+      "03": 4859,
+      "04": 531,
+      "05": 282666
+    },
+    "national_minority_list_votes": 41871,
+    "threshold_denominator": 6366733,
+    "national_minority_votes_by_code": {
+      "bolgar": 108,
+      "gorog": 159,
+      "horvat": 1307,
+      "lengyel": 147,
+      "nemet": 18419,
+      "ormeny": 116,
+      "roma": 19203,
+      "roman": 512,
+      "ruszin": 440,
+      "szlovak": 902,
+      "szloven": 179,
+      "ukran": 379
+    }
+  },
+  "checks": {
+    "candidate_metadata_vote_keys_match": true,
+    "list_and_candidate_polling_station_coverage_match": true,
+    "constituencies": 106,
+    "candidate_count": 659,
+    "list_count": 5,
+    "minority_count": 12,
+    "minority_detail_totals_match_nvi_aggregate": true
+  },
+  "notes": [
+    "candidate_id is the candidate serial number (SSZ.) shown in the NVI workbook's Paraméterek sheet, zero-padded for stable CSV keys.",
+    "list_code is the NVI list serial number shown in the NVI workbook's Paraméterek sheet.",
+    "list_votes are aggregated from polling-station list votes to county_id + oevk_id + list_code using the station-to-OEVK mapping from the candidate workbooks.",
+    "minority_result uses the valid-vote column N in each national-minority block; the 'Nemzetiségi összesen' block is not emitted as a separate minority.",
+    "Candidate party affiliations are intentionally not included; they belong to the separate augmentation step in the requirements document."
+  ]
+}
