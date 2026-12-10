@@ -1,0 +1,48 @@
+Smallest counterexample: variant full, notion dev1  [{'d': 3, 'axis': 'b-a-c', 'budgets': {'a': 1, 'b': 1, 'c': 1}, 'constituencies': [{'abc': 3, 'cab': 2}, {'abc': 3, 'acb': 1}, {'abc': 1, 'bac': 1, 'cab': 3}], 'total_voters': 14}]
+d = 3 constituencies, axis b-a-c, budgets k_a=1, k_b=1, k_c=1, 14 voters
+  constituency |  abc |  acb |  bac |  cab | total
+             1 |    3 |    0 |    0 |    2 |     5
+             2 |    3 |    1 |    0 |    0 |     4
+             3 |    1 |    0 |    1 |    3 |     5
+  list votes V: a=8, b=1, c=5
+  variant: full; notion: one-candidate-deviation equilibrium
+  Improvement cycle of length 4 under tie order a>b>c:
+  step 1: a:{1} b:{3} c:{2}
+      constituency winners a c b  | seats [1, 1, 1]  comp [4, 4, 3]  T [12, 5, 8]  list seats [1, 1, 1]  => payoffs (2, 2, 2)
+      a deviates to {3}: 2 -> 3  (payoffs become (3, 0, 2))
+  step 2: a:{3} b:{3} c:{2}
+      constituency winners - c a  | seats [1, 0, 1]  comp [2, 1, 3]  T [10, 2, 8]  list seats [2, 0, 1]  => payoffs (3, 0, 2)
+      b deviates to {1}: 0 -> 2  (payoffs become (2, 2, 2))
+  step 3: a:{3} b:{1} c:{2}
+      constituency winners b c a  | seats [1, 1, 1]  comp [4, 4, 3]  T [12, 5, 8]  list seats [1, 1, 1]  => payoffs (2, 2, 2)
+      a deviates to {1}: 2 -> 3  (payoffs become (3, 0, 2))
+  step 4: a:{1} b:{1} c:{2}
+      constituency winners a c -  | seats [1, 0, 1]  comp [4, 0, 3]  T [12, 1, 8]  list seats [2, 0, 1]  => payoffs (3, 0, 2)
+      b deviates to {3}: 0 -> 2  (payoffs become (2, 2, 2))
+  Reference checker, number of equilibria per tie order: a>b>c: 0, a>c>b: 0, b>a>c: 0, b>c>a: 0, c>a>b: 0, c>b>a: 0
+  Certificate (64 profiles) written to results/run_small_dirichlet\certificate_full_dev1.txt
+
+================================================================================
+Smallest counterexample: variant full, notion pne  [{'d': 3, 'axis': 'b-a-c', 'budgets': {'a': 1, 'b': 1, 'c': 1}, 'constituencies': [{'abc': 3, 'cab': 2}, {'abc': 3, 'acb': 1}, {'abc': 1, 'bac': 1, 'cab': 3}], 'total_voters': 14}]
+d = 3 constituencies, axis b-a-c, budgets k_a=1, k_b=1, k_c=1, 14 voters
+  constituency |  abc |  acb |  bac |  cab | total
+             1 |    3 |    0 |    0 |    2 |     5
+             2 |    3 |    1 |    0 |    0 |     4
+             3 |    1 |    0 |    1 |    3 |     5
+  list votes V: a=8, b=1, c=5
+  variant: full; notion: pure Nash equilibrium
+  Improvement cycle of length 4 under tie order a>b>c:
+  step 1: a:{1} b:{3} c:{2}
+      constituency winners a c b  | seats [1, 1, 1]  comp [4, 4, 3]  T [12, 5, 8]  list seats [1, 1, 1]  => payoffs (2, 2, 2)
+      a deviates to {3}: 2 -> 3  (payoffs become (3, 0, 2))
+  step 2: a:{3} b:{3} c:{2}
+      constituency winners - c a  | seats [1, 0, 1]  comp [2, 1, 3]  T [10, 2, 8]  list seats [2, 0, 1]  => payoffs (3, 0, 2)
+      b deviates to {1}: 0 -> 2  (payoffs become (2, 2, 2))
+  step 3: a:{3} b:{1} c:{2}
+      constituency winners b c a  | seats [1, 1, 1]  comp [4, 4, 3]  T [12, 5, 8]  list seats [1, 1, 1]  => payoffs (2, 2, 2)
+      a deviates to {1}: 2 -> 3  (payoffs become (3, 0, 2))
+  step 4: a:{1} b:{1} c:{2}
+      constituency winners a c -  | seats [1, 0, 1]  comp [4, 0, 3]  T [12, 1, 8]  list seats [2, 0, 1]  => payoffs (3, 0, 2)
+      b deviates to {3}: 0 -> 2  (payoffs become (2, 2, 2))
+  Reference checker, number of equilibria per tie order: a>b>c: 0, a>c>b: 0, b>a>c: 0, b>c>a: 0, c>a>b: 0, c>b>a: 0
+  Certificate (64 profiles) written to results/run_small_dirichlet\certificate_full_pne.txt
