@@ -1,0 +1,544 @@
+[
+ {
+  "instance": {
+   "d": 3,
+   "axis": "b-a-c",
+   "budgets": {
+    "a": 1,
+    "b": 1,
+    "c": 1
+   },
+   "constituencies": [
+    {
+     "abc": 3,
+     "cab": 2
+    },
+    {
+     "abc": 3,
+     "acb": 1
+    },
+    {
+     "abc": 1,
+     "bac": 1,
+     "cab": 3
+    }
+   ],
+   "total_voters": 14
+  },
+  "seed": 2,
+  "i": 775,
+  "dist": "dirichlet(0.5)",
+  "variant": "full",
+  "notion": "pne",
+  "status": "none",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 0,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 0,
+   "c>b>a": 0
+  }
+ },
+ {
+  "instance": {
+   "d": 3,
+   "axis": "b-a-c",
+   "budgets": {
+    "a": 1,
+    "b": 1,
+    "c": 1
+   },
+   "constituencies": [
+    {
+     "abc": 3,
+     "cab": 2
+    },
+    {
+     "abc": 3,
+     "acb": 1
+    },
+    {
+     "abc": 1,
+     "bac": 1,
+     "cab": 3
+    }
+   ],
+   "total_voters": 14
+  },
+  "seed": 2,
+  "i": 775,
+  "dist": "dirichlet(0.5)",
+  "variant": "full",
+  "notion": "dev1",
+  "status": "none",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 0,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 0,
+   "c>b>a": 0
+  }
+ },
+ {
+  "instance": {
+   "d": 3,
+   "axis": "a-b-c",
+   "budgets": {
+    "a": 1,
+    "b": 1,
+    "c": 1
+   },
+   "constituencies": [
+    {
+     "abc": 2,
+     "bac": 2
+    },
+    {
+     "bca": 4,
+     "cba": 1
+    },
+    {
+     "abc": 3,
+     "bca": 2
+    }
+   ],
+   "total_voters": 14
+  },
+  "seed": 2,
+  "i": 939,
+  "dist": "dirichlet(0.5)",
+  "variant": "full",
+  "notion": "pne",
+  "status": "none",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 0,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 0,
+   "c>b>a": 0
+  }
+ },
+ {
+  "instance": {
+   "d": 3,
+   "axis": "a-b-c",
+   "budgets": {
+    "a": 1,
+    "b": 1,
+    "c": 1
+   },
+   "constituencies": [
+    {
+     "abc": 2,
+     "bac": 2
+    },
+    {
+     "bca": 4,
+     "cba": 1
+    },
+    {
+     "abc": 3,
+     "bca": 2
+    }
+   ],
+   "total_voters": 14
+  },
+  "seed": 2,
+  "i": 939,
+  "dist": "dirichlet(0.5)",
+  "variant": "full",
+  "notion": "dev1",
+  "status": "none",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 0,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 0,
+   "c>b>a": 0
+  }
+ },
+ {
+  "instance": {
+   "d": 5,
+   "axis": "a-b-c",
+   "budgets": {
+    "a": 2,
+    "b": 2,
+    "c": 1
+   },
+   "constituencies": [
+    {
+     "bac": 2,
+     "bca": 2
+    },
+    {
+     "bac": 1,
+     "bca": 5
+    },
+    {
+     "abc": 1,
+     "bca": 1,
+     "cba": 2
+    },
+    {
+     "bac": 4,
+     "bca": 2
+    },
+    {
+     "abc": 1,
+     "cba": 1
+    }
+   ],
+   "total_voters": 22
+  },
+  "seed": 2,
+  "i": 264,
+  "dist": "dirichlet(0.5)",
+  "variant": "full",
+  "notion": "pne",
+  "status": "none",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 0,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 0,
+   "c>b>a": 0
+  }
+ },
+ {
+  "instance": {
+   "d": 5,
+   "axis": "b-a-c",
+   "budgets": {
+    "a": 2,
+    "b": 1,
+    "c": 1
+   },
+   "constituencies": [
+    {
+     "abc": 4
+    },
+    {
+     "acb": 2,
+     "bac": 1
+    },
+    {
+     "cab": 1
+    },
+    {
+     "acb": 1,
+     "bac": 3
+    },
+    {
+     "abc": 3,
+     "acb": 2
+    }
+   ],
+   "total_voters": 17
+  },
+  "seed": 2,
+  "i": 342,
+  "dist": "dirichlet(0.5)",
+  "variant": "full",
+  "notion": "pne",
+  "status": "none",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 0,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 0,
+   "c>b>a": 0
+  }
+ },
+ {
+  "instance": {
+   "d": 5,
+   "axis": "b-a-c",
+   "budgets": {
+    "a": 1,
+    "b": 1,
+    "c": 2
+   },
+   "constituencies": [
+    {
+     "abc": 2,
+     "acb": 3
+    },
+    {
+     "abc": 6
+    },
+    {
+     "abc": 3,
+     "acb": 2
+    },
+    {
+     "abc": 3,
+     "acb": 2,
+     "bac": 1
+    },
+    {
+     "acb": 2
+    }
+   ],
+   "total_voters": 24
+  },
+  "seed": 2,
+  "i": 484,
+  "dist": "dirichlet(0.5)",
+  "variant": "full",
+  "notion": "pne",
+  "status": "none",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 0,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 0,
+   "c>b>a": 0
+  }
+ },
+ {
+  "instance": {
+   "d": 5,
+   "axis": "b-a-c",
+   "budgets": {
+    "a": 1,
+    "b": 1,
+    "c": 2
+   },
+   "constituencies": [
+    {
+     "abc": 2,
+     "acb": 3
+    },
+    {
+     "abc": 6
+    },
+    {
+     "abc": 3,
+     "acb": 2
+    },
+    {
+     "abc": 3,
+     "acb": 2,
+     "bac": 1
+    },
+    {
+     "acb": 2
+    }
+   ],
+   "total_voters": 24
+  },
+  "seed": 2,
+  "i": 484,
+  "dist": "dirichlet(0.5)",
+  "variant": "full",
+  "notion": "dev1",
+  "status": "none",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 0,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 0,
+   "c>b>a": 0
+  }
+ },
+ {
+  "instance": {
+   "d": 5,
+   "axis": "a-c-b",
+   "budgets": {
+    "a": 1,
+    "b": 1,
+    "c": 2
+   },
+   "constituencies": [
+    {
+     "bca": 5
+    },
+    {
+     "bca": 1,
+     "cba": 1
+    },
+    {
+     "acb": 1,
+     "bca": 2,
+     "cab": 1
+    },
+    {
+     "bca": 5
+    },
+    {
+     "acb": 1,
+     "cba": 3
+    }
+   ],
+   "total_voters": 20
+  },
+  "seed": 2,
+  "i": 605,
+  "dist": "dirichlet(0.5)",
+  "variant": "full",
+  "notion": "pne",
+  "status": "none",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 0,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 0,
+   "c>b>a": 0
+  }
+ },
+ {
+  "instance": {
+   "d": 5,
+   "axis": "a-c-b",
+   "budgets": {
+    "a": 1,
+    "b": 1,
+    "c": 2
+   },
+   "constituencies": [
+    {
+     "bca": 5
+    },
+    {
+     "bca": 1,
+     "cba": 1
+    },
+    {
+     "acb": 1,
+     "bca": 2,
+     "cab": 1
+    },
+    {
+     "bca": 5
+    },
+    {
+     "acb": 1,
+     "cba": 3
+    }
+   ],
+   "total_voters": 20
+  },
+  "seed": 2,
+  "i": 605,
+  "dist": "dirichlet(0.5)",
+  "variant": "full",
+  "notion": "dev1",
+  "status": "none",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 0,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 0,
+   "c>b>a": 0
+  }
+ },
+ {
+  "instance": {
+   "d": 6,
+   "axis": "a-c-b",
+   "budgets": {
+    "a": 1,
+    "b": 2,
+    "c": 3
+   },
+   "constituencies": [
+    {
+     "cba": 2
+    },
+    {
+     "acb": 2
+    },
+    {
+     "acb": 2
+    },
+    {
+     "acb": 1,
+     "bca": 1
+    },
+    {
+     "cab": 3,
+     "cba": 3
+    },
+    {
+     "cab": 5,
+     "cba": 1
+    }
+   ],
+   "total_voters": 20
+  },
+  "seed": 2,
+  "i": 818,
+  "dist": "dirichlet(0.5)",
+  "variant": "full",
+  "notion": "pne",
+  "status": "none",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 0,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 0,
+   "c>b>a": 0
+  }
+ },
+ {
+  "instance": {
+   "d": 6,
+   "axis": "b-a-c",
+   "budgets": {
+    "a": 3,
+    "b": 2,
+    "c": 2
+   },
+   "constituencies": [
+    {
+     "acb": 2,
+     "cab": 1
+    },
+    {
+     "abc": 1,
+     "acb": 1
+    },
+    {
+     "abc": 5
+    },
+    {
+     "abc": 2
+    },
+    {
+     "bac": 2
+    },
+    {
+     "acb": 3
+    }
+   ],
+   "total_voters": 17
+  },
+  "seed": 2,
+  "i": 832,
+  "dist": "dirichlet(0.5)",
+  "variant": "full",
+  "notion": "pne",
+  "status": "none",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 0,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 0,
+   "c>b>a": 0
+  }
+ }
+]

@@ -1,0 +1,374 @@
+[
+ {
+  "instance": {
+   "d": 5,
+   "axis": "a-b-c",
+   "budgets": {
+    "a": 2,
+    "b": 1,
+    "c": 4
+   },
+   "constituencies": [
+    {
+     "abc": 3,
+     "bac": 1,
+     "bca": 2,
+     "cba": 2
+    },
+    {
+     "abc": 2,
+     "bac": 2,
+     "bca": 1,
+     "cba": 3
+    },
+    {
+     "bac": 7,
+     "bca": 3,
+     "cba": 2
+    },
+    {
+     "abc": 2,
+     "bac": 3,
+     "bca": 5,
+     "cba": 2
+    },
+    {
+     "abc": 4,
+     "bac": 3,
+     "bca": 3,
+     "cba": 2
+    }
+   ],
+   "total_voters": 52
+  },
+  "seed": 1,
+  "i": 116,
+  "dist": "uniform",
+  "variant": "loser",
+  "notion": "pne",
+  "status": "some",
+  "equilibria_per_order": {
+   "a>b>c": 3,
+   "a>c>b": 3,
+   "b>a>c": 0,
+   "b>c>a": 30,
+   "c>a>b": 32,
+   "c>b>a": 32
+  }
+ },
+ {
+  "instance": {
+   "d": 6,
+   "axis": "b-a-c",
+   "budgets": {
+    "a": 1,
+    "b": 4,
+    "c": 5
+   },
+   "constituencies": [
+    {
+     "abc": 5,
+     "acb": 2,
+     "bac": 2,
+     "cab": 4
+    },
+    {
+     "abc": 2,
+     "acb": 4,
+     "bac": 1,
+     "cab": 3
+    },
+    {
+     "abc": 2,
+     "acb": 3,
+     "bac": 2,
+     "cab": 3
+    },
+    {
+     "abc": 3,
+     "acb": 3,
+     "bac": 2,
+     "cab": 3
+    },
+    {
+     "abc": 2,
+     "acb": 2,
+     "bac": 3,
+     "cab": 3
+    },
+    {
+     "abc": 3,
+     "acb": 4,
+     "bac": 3,
+     "cab": 2
+    }
+   ],
+   "total_voters": 66
+  },
+  "seed": 1,
+  "i": 42,
+  "dist": "uniform",
+  "variant": "loser",
+  "notion": "pne",
+  "status": "some",
+  "equilibria_per_order": {
+   "a>b>c": 172,
+   "a>c>b": 70,
+   "b>a>c": 172,
+   "b>c>a": 0,
+   "c>a>b": 70,
+   "c>b>a": 70
+  }
+ },
+ {
+  "instance": {
+   "d": 6,
+   "axis": "a-c-b",
+   "budgets": {
+    "a": 1,
+    "b": 1,
+    "c": 1
+   },
+   "constituencies": [
+    {
+     "acb": 1,
+     "bca": 1,
+     "cba": 2
+    },
+    {
+     "acb": 1,
+     "bca": 1,
+     "cab": 1
+    },
+    {
+     "acb": 2,
+     "bca": 2,
+     "cab": 1,
+     "cba": 3
+    },
+    {
+     "acb": 3,
+     "bca": 2,
+     "cba": 2
+    },
+    {
+     "acb": 1,
+     "bca": 1,
+     "cab": 1,
+     "cba": 1
+    },
+    {
+     "acb": 2,
+     "bca": 1,
+     "cab": 4,
+     "cba": 1
+    }
+   ],
+   "total_voters": 34
+  },
+  "seed": 1,
+  "i": 66,
+  "dist": "uniform",
+  "variant": "full",
+  "notion": "pne",
+  "status": "some",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 8,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 8,
+   "c>b>a": 8
+  }
+ },
+ {
+  "instance": {
+   "d": 6,
+   "axis": "a-c-b",
+   "budgets": {
+    "a": 1,
+    "b": 1,
+    "c": 1
+   },
+   "constituencies": [
+    {
+     "acb": 1,
+     "bca": 1,
+     "cba": 2
+    },
+    {
+     "acb": 1,
+     "bca": 1,
+     "cab": 1
+    },
+    {
+     "acb": 2,
+     "bca": 2,
+     "cab": 1,
+     "cba": 3
+    },
+    {
+     "acb": 3,
+     "bca": 2,
+     "cba": 2
+    },
+    {
+     "acb": 1,
+     "bca": 1,
+     "cab": 1,
+     "cba": 1
+    },
+    {
+     "acb": 2,
+     "bca": 1,
+     "cab": 4,
+     "cba": 1
+    }
+   ],
+   "total_voters": 34
+  },
+  "seed": 1,
+  "i": 66,
+  "dist": "uniform",
+  "variant": "full",
+  "notion": "dev1",
+  "status": "some",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 8,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 8,
+   "c>b>a": 8
+  }
+ },
+ {
+  "instance": {
+   "d": 6,
+   "axis": "a-c-b",
+   "budgets": {
+    "a": 5,
+    "b": 1,
+    "c": 2
+   },
+   "constituencies": [
+    {
+     "acb": 2,
+     "bca": 2,
+     "cab": 5,
+     "cba": 4
+    },
+    {
+     "acb": 2,
+     "bca": 1,
+     "cab": 5,
+     "cba": 1
+    },
+    {
+     "acb": 1,
+     "bca": 4,
+     "cab": 3,
+     "cba": 7
+    },
+    {
+     "acb": 1,
+     "cba": 2
+    },
+    {
+     "acb": 2,
+     "bca": 1,
+     "cab": 2,
+     "cba": 6
+    },
+    {
+     "acb": 4,
+     "bca": 2
+    }
+   ],
+   "total_voters": 57
+  },
+  "seed": 1,
+  "i": 143,
+  "dist": "uniform",
+  "variant": "loser",
+  "notion": "pne",
+  "status": "some",
+  "equilibria_per_order": {
+   "a>b>c": 0,
+   "a>c>b": 0,
+   "b>a>c": 0,
+   "b>c>a": 21,
+   "c>a>b": 21,
+   "c>b>a": 21
+  }
+ },
+ {
+  "instance": {
+   "d": 7,
+   "axis": "b-a-c",
+   "budgets": {
+    "a": 2,
+    "b": 1,
+    "c": 1
+   },
+   "constituencies": [
+    {
+     "abc": 5,
+     "acb": 3,
+     "bac": 4,
+     "cab": 2
+    },
+    {
+     "acb": 3,
+     "bac": 3,
+     "cab": 3
+    },
+    {
+     "abc": 4,
+     "acb": 4,
+     "bac": 1,
+     "cab": 4
+    },
+    {
+     "abc": 5,
+     "acb": 2,
+     "bac": 2,
+     "cab": 4
+    },
+    {
+     "abc": 1,
+     "acb": 1,
+     "bac": 2,
+     "cab": 5
+    },
+    {
+     "abc": 4,
+     "acb": 3,
+     "bac": 4,
+     "cab": 1
+    },
+    {
+     "abc": 4,
+     "acb": 4,
+     "bac": 3,
+     "cab": 3
+    }
+   ],
+   "total_voters": 84
+  },
+  "seed": 1,
+  "i": 81,
+  "dist": "uniform",
+  "variant": "full",
+  "notion": "pne",
+  "status": "some",
+  "equilibria_per_order": {
+   "a>b>c": 4,
+   "a>c>b": 4,
+   "b>a>c": 0,
+   "b>c>a": 0,
+   "c>a>b": 4,
+   "c>b>a": 0
+  }
+ }
+]
