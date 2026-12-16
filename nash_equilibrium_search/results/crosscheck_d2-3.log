@@ -1,0 +1,4 @@
+d=2: 500 instances checked in 11.3s
+d=3: 500 instances checked in 65.2s
+
+1000 instances x 3 variants x 6 orders; 0 with mismatches.
