@@ -323,7 +323,8 @@ ChatGPT was used as an assistive tool during the development of the code and pre
 - creating and refining the preprocessing script for the 2022 and 2026 NVI election archives;
 - assisting with online source research and extraction to identify missing candidate nominating-party information and augment candidate metadata;
 - assisting with the extraction and conversion of the 2018 election results into the CSV format required by the simulator;
-- helping translate the project pseudocode into the election-simulation model and Python implementation.
+- creating the Read.me file guiding throigh the project;
+- translating the project pseudocode into the election-simulation model and Python implementation.
 
 The use of ChatGPT was limited to coding, data-preparation assistance and research support. The resulting data and simulation outputs were reviewed by the authors. Visual checks and programmatic sanity checks were carried out at each stage of preprocessing and simulation; the implemented checks passed on the project datasets and runs.
 
