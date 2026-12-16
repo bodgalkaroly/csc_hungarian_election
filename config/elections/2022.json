@@ -1,0 +1,55 @@
+{
+  "year": 2022,
+  "election_date": "2022-04-03",
+  "smd_seats": 106,
+  "national_list_seats": 93,
+  "threshold_default_pct": 5,
+  "list_threshold_pct": {
+    "01": 10,
+    "02": 15
+  },
+  "threshold_notes": {
+    "01": "FIDESZ-KDNP joint list of two parties: 10% threshold",
+    "02": "Egységben Magyarországért joint list formed by six parties: 15% threshold",
+    "03": "Mi Hazánk standalone list: 5% threshold",
+    "04": "NÉP standalone list: 5% threshold",
+    "05": "MEMO standalone list: 5% threshold",
+    "06": "MKKP standalone list: 5% threshold"
+  },
+  "official_benchmark": {
+    "national_list_votes_including_postal": {
+      "01": 3060706,
+      "02": 1947331,
+      "03": 332487,
+      "04": 39720,
+      "05": 58929,
+      "06": 185052
+    },
+    "smd_mandates": {
+      "01": 87,
+      "02": 19,
+      "03": 0,
+      "04": 0,
+      "05": 0,
+      "06": 0
+    },
+    "party_list_mandates": {
+      "01": 48,
+      "02": 38,
+      "03": 6,
+      "04": 0,
+      "05": 0,
+      "06": 0
+    },
+    "minority_mandates": {
+      "nemet": 1
+    },
+    "preferential_minority_quota": 23085,
+    "total_mandates": 199
+  },
+  "official_sources": [
+    "https://vtr.valasztas.hu/ogy2022/orszaggyules-osszetetele",
+    "https://vtr.valasztas.hu/ogy2022/data/04161400/szavossz/html/eredmenyek.html",
+    "https://odihr.osce.org/sites/default/files/f/documents/8/0/523892.pdf"
+  ]
+}

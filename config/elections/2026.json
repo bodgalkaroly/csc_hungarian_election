@@ -1,0 +1,48 @@
+{
+  "year": 2026,
+  "election_date": "2026-04-12",
+  "smd_seats": 106,
+  "national_list_seats": 93,
+  "threshold_default_pct": 5,
+  "list_threshold_pct": {
+    "05": 10
+  },
+  "threshold_notes": {
+    "05": "FIDESZ-KDNP joint list of two parties: 10% threshold",
+    "01": "MKKP standalone list: 5% threshold",
+    "02": "TISZA standalone list: 5% threshold",
+    "03": "Mi Hazánk standalone list: 5% threshold",
+    "04": "DK standalone list: 5% threshold"
+  },
+  "official_benchmark": {
+    "national_list_votes_including_postal": {
+      "01": 51965,
+      "02": 3385890,
+      "03": 358372,
+      "04": 70298,
+      "05": 2458337
+    },
+    "smd_mandates": {
+      "01": 0,
+      "02": 96,
+      "03": 0,
+      "04": 0,
+      "05": 10
+    },
+    "party_list_mandates": {
+      "01": 0,
+      "02": 45,
+      "03": 6,
+      "04": 0,
+      "05": 42
+    },
+    "minority_mandates": {},
+    "preferential_minority_quota": 26712,
+    "total_mandates": 199
+  },
+  "official_sources": [
+    "https://vtr.valasztas.hu/ogy2026/informaciok/mandatumszamitas-eredmenye",
+    "https://vtr.valasztas.hu/ogy2026/informaciok/orszagos-listas-mandatumok-szamitasa",
+    "https://vtr.valasztas.hu/ogy2026"
+  ]
+}
