@@ -2,7 +2,7 @@
 
 This repository contains the computational code used to produce the simulation and ablation-study results for the course paper **“Strategic Party Nomination in a Two-tier Electoral System”**, written for the course **Computational Social Choice**.
 
-**Authors:** Antoni Kibart, Shubham Rajani, and Andor Bodgál.
+**Authors:** Andor Bodgál, Antoni Kibart, and Shubham Rajani.
 
 The repository contains two connected but separately runnable computational components:
 
