@@ -42,7 +42,15 @@ DEFAULT_ORDER = (0, 1, 2)
 VARIANTS = ("none", "loser", "full")
 
 
+# Instances WITHOUT the single-peakedness restriction use axis = None (written "unrestricted"
+# in JSON). Then all 6 rankings are allowed; every other rule of the game is unchanged.
+# Only the paper's Proposition 1 needs this; all random searches use a real axis.
+UNRESTRICTED = None
+
+
 def axis_name(axis):
+    if axis is UNRESTRICTED:
+        return "unrestricted"
     return "-".join(PARTIES[p] for p in axis)
 
 
@@ -62,14 +70,17 @@ def is_single_peaked(ranking, axis):
 
 
 def allowed_rankings(axis):
-    """Indices (into RANKINGS) of the 4 rankings that are single-peaked w.r.t. the axis."""
+    """Indices (into RANKINGS) of the 4 rankings that are single-peaked w.r.t. the axis
+    (all 6 rankings if the instance is unrestricted, axis = None)."""
+    if axis is UNRESTRICTED:
+        return list(range(len(RANKINGS)))
     return [r for r, ranking in enumerate(RANKINGS) if is_single_peaked(ranking, axis)]
 
 
 @dataclass
 class Instance:
     d: int              # number of constituencies
-    axis: tuple         # (left, middle, right) party indices
+    axis: tuple         # (left, middle, right) party indices, or None = unrestricted
     budgets: tuple      # (k_a, k_b, k_c)
     counts: list        # counts[j][r]: voters in constituency j with ranking RANKINGS[r]
 
@@ -109,7 +120,10 @@ class Instance:
 
     @staticmethod
     def from_dict(data):
-        axis = tuple(PARTIES.index(x) for x in data["axis"].split("-"))
+        if data["axis"] == axis_name(UNRESTRICTED):
+            axis = UNRESTRICTED
+        else:
+            axis = tuple(PARTIES.index(x) for x in data["axis"].split("-"))
         budgets = tuple(data["budgets"][x] for x in PARTIES)
         counts = [[c.get(name, 0) for name in RANKING_NAMES] for c in data["constituencies"]]
         return Instance(data["d"], axis, budgets, counts)
