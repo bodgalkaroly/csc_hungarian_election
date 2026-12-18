@@ -1,0 +1,30 @@
+{
+ "seed": 2026,
+ "instances_per_setting": 30000,
+ "failures": {
+  "d3-random": {
+   "none": 0,
+   "loser": 106,
+   "full": 131
+  },
+  "d3-equal": {
+   "none": 0,
+   "loser": 35,
+   "full": 617
+  },
+  "d4-random": {
+   "none": 0,
+   "loser": 29,
+   "full": 29
+  },
+  "d4-equal": {
+   "none": 0,
+   "loser": 9,
+   "full": 37
+  }
+ },
+ "failures_total": 993,
+ "failures_distinct": 993,
+ "failures_with_pne_without_compensation": 993,
+ "cycles_with_list_only_move": 993
+}

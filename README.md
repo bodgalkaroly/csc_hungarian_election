@@ -11,6 +11,30 @@ The repository contains two connected but separately runnable computational comp
 
 The code in this repository was used both to derive the Hungarian election simulation and ablation results, and to run the simulations and computational searches for the strategic party-nomination model.
 
+**Summary.** In a two-tier system such as Hungary's, voters elect constituency winners and a national list, and votes "wasted" in the constituencies can be added to a party's list votes as compensation. The paper studies this system in two parts. Part 1 rebuilds the Hungarian parliamentary elections of 2018, 2022 and 2026 from the official data and changes one rule at a time (an ablation study). Part 2 is a game in which parties with a limited number of candidates choose the constituencies to run in, and asks when this game has a pure Nash equilibrium (PNE) under no, loser-only and full compensation.
+
+**Contents**
+
+- [Part 1: Ablation study](#part-1-ablation-study)
+  - [Repository contents](#repository-contents)
+  - [How the code supports the paper](#how-the-code-supports-the-paper)
+  - [Main election project](#main-election-project)
+  - [Preprocessed election data](#preprocessed-election-data)
+  - [Configuration](#configuration)
+  - [Installation](#installation)
+  - [Validation and reproducibility](#validation-and-reproducibility)
+  - [Generative AI use statement](#generative-ai-use-statement)
+  - [Notes and limitations](#notes-and-limitations)
+- [Part 2: Nomination game](#part-2-nomination-game)
+  - [Model](#model)
+  - [Scripts](#scripts)
+  - [Install and test](#install-and-test)
+  - [Reproduce the paper](#reproduce-the-paper)
+  - [Additional analyses (not in the paper)](#additional-analyses-not-in-the-paper)
+- [Use of generative AI](#use-of-generative-ai)
+
+# Part 1: Ablation study
+
 ## Repository contents
 
 ```text
@@ -30,6 +54,11 @@ csc_hungarian_election/
 │   ├── witness.py
 │   ├── plots.py
 │   ├── experiments.py
+│   ├── tiefree.py
+│   ├── search_tiefree.py
+│   ├── reproduce_paper.py
+│   ├── ...                  # additional analyses, see Part 2
+│   ├── results/
 │   ├── tests/
 │   ├── requirements.txt
 │   └── README.md
@@ -339,3 +368,98 @@ The use of ChatGPT was limited to coding, data-preparation assistance and resear
 ## License
 
 No license is specified here. Add a repository license if you intend to grant others explicit permission to reuse, modify or distribute the code.
+
+# Part 2: Nomination game
+
+The code is in [`nash_equilibrium_search/`](nash_equilibrium_search/). It does not use the election data of Part 1.
+
+## Model
+
+- There is a set A of three parties (a, b, c) and a set D of constituencies. Constituency d has a set N_d of voters, each with a strict ranking of the parties.
+- Party p has a budget k_p. Its strategy is a set S_p ⊆ D of constituencies with |S_p| ≤ k_p, in each of which it runs one candidate.
+- In every constituency, voters vote sincerely for the party they rank highest among those running there, and the plurality winner gets the seat.
+- The list vote V_p is the number of voters in all constituencies who rank p first, whatever the nominations.
+- Compensation c_p is *none* (0), *loser-only* (all votes of p's losing candidates) or *full* (loser-only plus max{0, v − r − 1} for each winning candidate of p, with v its own votes and r the runner-up's votes; r = 0 if unopposed).
+- The |D| list seats are divided by largest remainder in proportion to T_p = V_p + c_p.
+- A fixed tie order ≫ over the parties breaks both plurality ties and largest-remainder ties.
+- The payoff of p is its number of constituency seats plus its number of list seats. A PNE is a profile in which no party can gain by switching to any other strategy.
+
+## Scripts
+
+| File | Role |
+|---|---|
+| `reproduce_paper.py` | Checks the paper's examples and search results, with PASS/FAIL |
+| `search_tiefree.py` | The random search of the section "How common are failures?" |
+| `tiefree.py` | Generates the random single-peaked instances in which no plurality tie is possible |
+| `model.py` | The rules of the game, with exact fractions |
+| `fast_checker.py`, `strategies.py` | Finds all PNE by checking every strategy profile (numpy) |
+| `simple_checker.py` | A second, slower PNE checker, used only to validate the fast one |
+| `crosscheck.py` | Compares the two checkers on random instances |
+| `witness.py` | Follows best responses until a cycle is found |
+| `tests/` | Unit tests |
+
+## Install and test
+
+Python 3.10 or later. Run everything in Part 2 from inside `nash_equilibrium_search/`:
+
+```bash
+cd nash_equilibrium_search
+python -m venv .venv
+.venv\Scripts\activate            # macOS / Linux: source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pytest
+```
+
+This folder has its own `requirements.txt`, with pinned major versions and pytest.
+
+## Reproduce the paper
+
+```bash
+python reproduce_paper.py          # a few seconds
+python reproduce_paper.py --full   # about 5 minutes on 4 processes
+```
+
+Both commands recompute Propositions 1, 4 and 5. Without `--full`, the search results are read from `results/reproduce_paper_search.json`, which was written by a `--full` run; with `--full`, the search is run again. Use `--processes N` to change the number of parallel processes; it does not affect the results.
+
+| Paper item | Command | Expected output |
+|---|---|---|
+| Proposition 1 (no compensation, unrestricted preferences) | `reproduce_paper.py` | 0 PNE under no compensation for all 6 tie orders |
+| Conjecture 1 (no compensation, single-peaked, tie-free) | `reproduce_paper.py --full` | 0 failures in 120,000 instances; this is evidence, not a proof |
+| Propositions 2 and 3 (two parties) | none | Proved in the paper; no code |
+| Proposition 4 (loser-only) | `reproduce_paper.py` | List votes (1, 1, 8); PNE: 6 none, 0 loser-only, 4 full; cycle of 6 moves |
+| Proposition 5 (full) | `reproduce_paper.py` | List votes (8, 1, 5); PNE: 6 none, 8 loser-only, 0 full; cycle of 4 moves |
+| Failure table | `reproduce_paper.py --full` | The table below |
+| Paired check | `reproduce_paper.py --full` | All 993 failures have a PNE under no compensation, for all 6 tie orders |
+| Cycle statement | `reproduce_paper.py --full` | All 993 best-response cycles contain a move that pays only through list seats |
+
+Number of failures (no PNE under any of the 6 tie orders) per 30,000 instances:
+
+| Setting | none | loser-only | full |
+|---|---|---|---|
+| \|D\| = 3, random budgets | 0 | 106 | 131 |
+| \|D\| = 3, equal budgets | 0 | 35 | 617 |
+| \|D\| = 4, random budgets | 0 | 29 | 29 |
+| \|D\| = 4, equal budgets | 0 | 9 | 37 |
+| Total | 0 | 179 | 814 |
+
+**Reproducibility.** The search uses seed 2026, and every instance has its own random stream, so instance i is always the same. Nothing is approximated: for every instance, all strategy profiles are checked under all three compensation rules and all 6 tie orders, with integer arithmetic. The fast checker is validated against the simple one, which is a separate implementation; for Propositions 1, 4 and 5, `reproduce_paper.py` runs both.
+
+## Additional analyses (not in the paper)
+
+- `scaling.py`: whether failures survive when all voter counts are multiplied by t.
+- `channels.py`: whether profitable moves gain list seats through a party's own compensation votes or by reducing a rival's.
+- `eq_properties.py`: properties of the equilibria (number of PNE, budget use, seats of the middle party).
+- `experiments.py`: earlier, smaller random runs and an exhaustive search of tiny instances.
+
+Their commands are in [`nash_equilibrium_search/README.md`](nash_equilibrium_search/README.md).
+
+# Use of generative AI
+
+Two generative AI tools were used for the code in this repository:
+
+- **ChatGPT (OpenAI)** for Part 1, the ablation study. The details are in the [Generative AI use statement](#generative-ai-use-statement) in Part 1.
+- **Claude Code (Anthropic)** for Part 2, the nomination game. It was used to write the Python code and the unit tests, to run the computational searches, and to write the documentation of Part 2.
+
+The use of ChatGPT and Claude Code was limited to coding, data-preparation assistance and research support. The resulting data and simulation outputs were reviewed by the authors. Visual checks and programmatic sanity checks were carried out at each stage of preprocessing and simulation; the implemented checks passed on the project datasets and runs.
+
+All the results were checked by the authors.
