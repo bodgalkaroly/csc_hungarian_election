@@ -460,4 +460,6 @@ Two generative AI tools were used for the code in this repository:
 - **ChatGPT (OpenAI)** for Part 1, the ablation study. The details are in the [Generative AI use statement](#generative-ai-use-statement) in Part 1.
 - **Claude Code (Anthropic)** for Part 2, the nomination game. It was used to write the Python code and the unit tests, to run the computational searches, and to write the documentation of Part 2.
 
-The results were checked by the authors.
+The use of ChatGPT and Claude Code was limited to coding, data-preparation assistance and research support. The resulting data and simulation outputs were reviewed by the authors. Visual checks and programmatic sanity checks were carried out at each stage of preprocessing and simulation; the implemented checks passed on the project datasets and runs.
+
+All the results were checked by the authors.
